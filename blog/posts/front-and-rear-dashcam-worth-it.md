@@ -1,6 +1,6 @@
 ---
 title: Front or front-and-rear dashcam: do you need both?
-description: A rear camera costs extra and adds a cable. When a second camera is worth it, what it actually catches, where to mount it, and how to check both views on a computer.
+description: A rear camera costs extra and adds a cable. When a second camera is worth it, what it catches, where to mount it and how to check both views.
 date: 2026-12-05
 ---
 

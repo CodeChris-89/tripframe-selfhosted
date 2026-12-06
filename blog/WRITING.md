@@ -5,7 +5,7 @@ Posts are Markdown files in `blog/posts/`. The file name is the URL: `blog/posts
 ```markdown
 ---
 title: The title, also the page title in Google (under 60 characters; " | Tripframe" is added only when it still fits)
-description: One or two sentences for search results (120 to 155 characters)
+description: One or two sentences for search results (120 to 155 characters; the build stops on longer titles or descriptions)
 date: 2026-11-07
 ---
 

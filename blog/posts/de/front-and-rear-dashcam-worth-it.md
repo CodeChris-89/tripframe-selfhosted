@@ -1,6 +1,6 @@
 ---
 title: Dashcam vorn oder vorn und hinten: Brauchst du beides?
-description: Eine Heckkamera kostet extra und braucht ein Kabel. Wann sich die zweite Kamera lohnt, was sie aufzeichnet, wo du sie anbringst und wie du beide Ansichten am Computer prüfst.
+description: Eine Heckkamera kostet extra und braucht ein Kabel. Wann sich die zweite Kamera lohnt, was sie aufzeichnet, wo sie hingehört und wie du beides prüfst.
 date: 2026-12-05
 ---
 

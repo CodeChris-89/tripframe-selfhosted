@@ -1,6 +1,6 @@
 ---
-title: Dashcam frontal ou frontal e traseira: você precisa das duas?
-description: Uma câmera traseira custa mais e exige um cabo. Quando a segunda câmera vale a pena, o que ela registra, onde instalar e como conferir as duas imagens no computador.
+title: Dashcam frontal ou frontal e traseira: precisa das duas?
+description: Uma câmera traseira custa mais e exige um cabo. Quando a segunda câmera vale a pena, o que registra, onde instalar e como conferir as duas imagens.
 date: 2026-12-05
 ---
 

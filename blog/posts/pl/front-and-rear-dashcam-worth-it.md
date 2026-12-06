@@ -1,5 +1,5 @@
 ---
-title: Kamera samochodowa z przodu czy z przodu i z tyłu: czy potrzebujesz obu?
+title: Kamera z przodu czy z przodu i z tyłu: czy potrzebujesz obu?
 description: Tylna kamera kosztuje więcej i wymaga kabla. Kiedy druga kamera się opłaca, co nagrywa, gdzie ją zamontować i jak sprawdzić oba obrazy na komputerze.
 date: 2026-12-05
 ---

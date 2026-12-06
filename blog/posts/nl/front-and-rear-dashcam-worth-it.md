@@ -1,6 +1,6 @@
 ---
 title: Dashcam voor of voor en achter: heb je beide nodig?
-description: Een achtercamera kost extra en vraagt een kabel. Wanneer een tweede camera de moeite waard is, wat hij vastlegt, waar je hem monteert en hoe je beide beelden op de computer controleert.
+description: Een achtercamera kost extra en vraagt een kabel. Wanneer een tweede camera loont, wat hij vastlegt, waar je hem monteert en hoe je beide beelden checkt.
 date: 2026-12-05
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Dashcam avant ou avant et arrière : faut-il les deux ?
-description: Une caméra arrière coûte plus cher et demande un câble. Quand une seconde caméra vaut le coup, ce qu'elle filme, où la poser et comment vérifier les deux vues sur ordinateur.
+description: Une caméra arrière coûte plus et demande un câble. Quand une seconde caméra vaut le coup, ce qu'elle filme, où la poser et comment vérifier les deux vues.
 date: 2026-12-05
 ---
 

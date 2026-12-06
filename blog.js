@@ -59,6 +59,9 @@ function readPost(file, slug) {
   const meta = Object.fromEntries(m[1].split('\n').map((l) => [l.slice(0, l.indexOf(':')).trim(), unquote(l.slice(l.indexOf(':') + 1).trim())]));
   for (const k of ['title', 'description', 'date']) if (!meta[k]) throw new Error(`${file}: missing ${k}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${file}: date must be YYYY-MM-DD`);
+  // Search results cut longer ones off (see blog/WRITING.md).
+  if (meta.title.length > 60) throw new Error(`${file}: title is ${meta.title.length} characters, keep it at 60 or less`);
+  if (meta.description.length > 155) throw new Error(`${file}: description is ${meta.description.length} characters, keep it at 155 or less`);
   return { ...meta, slug, words: m[2].split(/\s+/).length, ...withToc(marked.parse(m[2])) };
 }
 
