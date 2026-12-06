@@ -1,6 +1,6 @@
 ---
-title: "Come riprodurre i video H.265 (HEVC) della dashcam su Windows e Mac"
-description: "Schermo nero, solo audio o «impossibile riprodurre questo file»? Probabilmente la tua dashcam registra in H.265. Ecco come riprodurlo in Edge, Chrome, Safari e VLC, o evitarlo del tutto."
+title: Riprodurre video H.265 (HEVC) della dashcam su Windows e Mac
+description: Schermo nero o solo audio? La tua dashcam registra probabilmente in H.265. Come riprodurlo in Edge, Chrome, Safari e VLC, o evitarlo.
 date: 2026-10-29
 ---
 

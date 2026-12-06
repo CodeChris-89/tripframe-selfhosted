@@ -1,6 +1,6 @@
 ---
 title: Dashcam und Hitze: So schützt du deine Kamera im Sommer
-description: Ein in der Sonne geparktes Auto wird viel heißer als das Wetter vermuten lässt. Warum Hitze Dashcams und SD-Karten zerstört, Superkondensator oder Akku, und einfache Gewohnheiten.
+description: Ein Auto in der Sonne wird viel heißer als gedacht. Warum Hitze Dashcams und SD-Karten schadet, Superkondensator oder Akku, und was hilft.
 date: 2026-11-14
 ---
 

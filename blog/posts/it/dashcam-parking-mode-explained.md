@@ -1,6 +1,6 @@
 ---
 title: "La modalità parcheggio della dashcam spiegata"
-description: "Rilevamento del movimento, degli urti, time-lapse e radar: cosa fanno le modalità parcheggio, come alimentarle senza scaricare la batteria e come trovare le clip dopo."
+description: Movimento, urto, time-lapse e radar: cosa fanno le modalità parcheggio, come alimentarle senza scaricare la batteria e come trovare le clip.
 date: 2026-10-29
 ---
 

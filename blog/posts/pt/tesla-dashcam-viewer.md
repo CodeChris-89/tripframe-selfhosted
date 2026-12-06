@@ -1,6 +1,6 @@
 ---
-title: "Como ver as gravações do TeslaCam e do Modo Sentinela no computador"
-description: "O visualizador do carro da Tesla serve para uma olhada rápida. Para percorrer RecentClips, SavedClips e SentryClips no PC ou no Mac, com dianteira e traseira sincronizadas, use o navegador."
+title: Como ver gravações do TeslaCam e Modo Sentinela no PC
+description: O visualizador do Tesla serve para uma olhada rápida. Para ver RecentClips, SavedClips e SentryClips no PC ou Mac, use o navegador.
 date: 2026-10-29
 ---
 

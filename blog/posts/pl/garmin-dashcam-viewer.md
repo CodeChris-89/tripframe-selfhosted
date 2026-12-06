@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery Garmin Dash Cam na PC lub Macu
-description: Kamery samochodowe Garmin zapisują pliki z krótkimi nazwami i bez daty. Oto jak obejrzeć nagrania z modeli Mini, 47, 57, 67W i serii X na komputerze, posortowane według czasu nagrania.
+title: Jak obejrzeć nagrania z kamery Garmin na PC lub Macu
+description: Kamery Garmin nadają krótkie nazwy bez daty. Jak oglądać nagrania z Mini, 47, 57, 67W i serii X na komputerze, uporządkowane według czasu.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Die besten SD-Karten für Dashcams 2026
-description: Eine Dashcam schreibt ununterbrochen auf ihre Karte, deshalb verschleißen normale Karten schnell. Diese High-Endurance-microSD-Karten halten durch, dazu die passende Kapazität für deine Kamera.
+description: Eine Dashcam schreibt ständig, normale Karten verschleißen schnell. Die High-Endurance-microSD-Karten, die halten, und wie viel Speicher du brauchst.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Viofo na komputerze
-description: Własna aplikacja Viofo jest stworzona na telefon. Oto jak obejrzeć nagrania z modeli A119, A129, A139, A229 i A329 na PC lub Macu, z kamerą przednią i tylną w synchronizacji oraz trasą GPS na mapie.
+title: Jak obejrzeć nagrania z kamery Viofo na komputerze
+description: Aplikacja Viofo jest na telefon. Jak oglądać nagrania z A119, A129, A139, A229 i A329 na PC lub Macu, przód i tył zsynchronizowane.
 date: 2026-10-29
 ---
 

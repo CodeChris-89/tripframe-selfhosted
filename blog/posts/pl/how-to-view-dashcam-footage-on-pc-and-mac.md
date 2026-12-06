@@ -1,6 +1,6 @@
 ---
 title: Jak obejrzeć nagrania z kamery samochodowej na PC lub Macu
-description: Przewodnik krok po kroku, jak przenieść nagrania z dowolnej kamery samochodowej i obejrzeć je w systemie Windows lub macOS, z kamerą przednią i tylną razem oraz nagraniami we właściwej kolejności.
+description: Krok po kroku: jak zgrać nagrania z każdej kamery i oglądać je w Windows lub macOS, przód i tył razem, klipy we właściwej kolejności.
 date: 2026-10-29
 ---
 

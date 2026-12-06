@@ -1,6 +1,6 @@
 ---
 title: "Cómo ver las grabaciones de una dashcam Rexing en PC o Mac"
-description: "Las dashcams Rexing son asequibles y se venden mucho por internet. Así puedes ver en un ordenador las grabaciones de las V1, V5 y serie S, ordenadas por día y hora, con delantera y trasera juntas."
+description: Las dashcams Rexing son baratas y se venden en todas partes. Cómo ver las grabaciones de V1, V5 y serie S en un ordenador, por día y hora.
 date: 2026-10-29
 ---
 

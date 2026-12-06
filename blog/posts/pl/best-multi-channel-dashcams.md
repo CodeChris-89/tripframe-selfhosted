@@ -1,6 +1,6 @@
 ---
-title: Najlepsze wielokanałowe kamery samochodowe 2026 roku (3 i 4 kamery)
-description: Kierowcy współdzielonych przejazdów, taksówkarze i rodziny chcą więcej niż przód i tył. Te trzy- i czterokanałowe kamery samochodowe obejmują drogę, wnętrze i boki auta.
+title: Najlepsze kamery wielokanałowe 2026 (3 i 4 kamery)
+description: Kierowcy przewozów, taksówkarze i rodziny chcą więcej niż przód i tył. Kamery 3- i 4-kanałowe, które nagrywają drogę, wnętrze i boki auta.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Как смотреть записи TeslaCam и режима Sentry на компьютере
-description: Встроенный просмотр в Tesla подходит для беглого взгляда. Чтобы разобрать RecentClips, SavedClips и SentryClips на ПК или Mac с синхронными передней и задней камерами, используйте браузер.
+description: Встроенного просмотрщика Tesla хватает для беглого взгляда. Чтобы смотреть RecentClips, SavedClips и SentryClips на ПК или Mac, нужен браузер.
 date: 2026-10-29
 ---
 

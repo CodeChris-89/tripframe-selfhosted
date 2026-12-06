@@ -1,6 +1,6 @@
 ---
 title: Como instalar uma dashcam: posição, cabos e ligação direta
-description: Onde montar uma dashcam, como esconder o cabo e quando ligá-la à caixa de fusíveis. Um guia prático, e como conferir no computador se a câmera enxerga o que deveria.
+description: Onde instalar a dashcam, como esconder o cabo e quando ligar direto. Um guia prático, e como conferir no computador o que a câmera vê.
 date: 2026-10-31
 ---
 

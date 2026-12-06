@@ -1,6 +1,6 @@
 ---
 title: "Como ver as gravações da dashcam Redtiger no computador"
-description: "A F7N da Redtiger e outras dashcams 4K econômicas são campeãs de vendas. Veja como assistir às gravações no PC ou no Mac, com dianteira e traseira sincronizadas e a rota de GPS quando houver."
+description: A Redtiger F7N e outras dashcams 4K baratas são campeãs de venda. Como ver as gravações no PC ou Mac, frente e traseira sincronizadas, com GPS.
 date: 2026-10-29
 ---
 

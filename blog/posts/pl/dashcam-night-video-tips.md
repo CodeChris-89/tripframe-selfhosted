@@ -1,6 +1,6 @@
 ---
-title: Kamera samochodowa w nocy: jak uzyskać czytelniejsze nagranie po ciemku
-description: Dlaczego nagrania z kamery samochodowej w nocy są ziarniste lub prześwietlone, co naprawdę pomaga (matryca, HDR/WDR, czysta szyba, miejsce montażu) i jak sprawdzić, czy tablica jest czytelna.
+title: Kamera samochodowa w nocy: czytelniejsze nagrania
+description: Dlaczego nocne nagrania są ziarniste lub prześwietlone, co naprawdę pomaga (matryca, HDR, czysta szyba, montaż) i jak sprawdzić tablicę.
 date: 2026-11-07
 ---
 

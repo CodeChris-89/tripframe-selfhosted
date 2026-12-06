@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Redtiger-dashcambeelden op je computer
-description: De F7N en andere goedkope 4K-dashcams van Redtiger zijn bestsellers. Zo bekijk je de beelden op een pc of Mac, voor en achter synchroon, met de GPS-route waar die beschikbaar is.
+description: De Redtiger F7N en andere budget-4K-dashcams zijn bestsellers. Zo bekijk je de beelden op pc of Mac, voor en achter synchroon, met GPS-route.
 date: 2026-10-29
 ---
 

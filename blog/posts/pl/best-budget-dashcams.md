@@ -1,6 +1,6 @@
 ---
 title: Najlepsze budżetowe kamery samochodowe 2026 roku
-description: Dobre kamery samochodowe nie muszą już kosztować fortuny. Oto modele do około 120 dolarów, które nagrywają wyraźnie i niezawodnie, oraz to, z czego rezygnujesz w porównaniu z droższymi.
+description: Dobra kamera nie kosztuje już fortuny. Najlepsze modele poniżej ok. 120 $ z wyraźnym obrazem i to, z czego rezygnujesz wobec droższych.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: So siehst du TeslaCam- und Sentry-Mode-Aufnahmen auf deinem Computer an
-description: Teslas Viewer im Auto ist für einen schnellen Blick in Ordnung. Um RecentClips, SavedClips und SentryClips am PC oder Mac durchzugehen, Front und Heck synchron, nutze deinen Browser.
+title: TeslaCam- und Sentry-Mode-Aufnahmen am Computer ansehen
+description: Der Viewer im Tesla reicht für einen kurzen Blick. RecentClips, SavedClips und SentryClips am PC oder Mac durchsehen? Einfach im Browser.
 date: 2026-10-29
 ---
 

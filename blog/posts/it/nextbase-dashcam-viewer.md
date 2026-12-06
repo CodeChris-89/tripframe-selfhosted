@@ -1,6 +1,6 @@
 ---
 title: "Come guardare sul computer i video della dashcam Nextbase"
-description: "Riproduci le registrazioni di Nextbase 622GW, 522GW, 422GW e Piqo su PC o Mac senza MyNextbase Player. Anteriore e posteriore sincronizzati, ordinati per giorno e ora."
+description: Riproduci i video di Nextbase 622GW, 522GW, 422GW e Piqo su PC o Mac senza MyNextbase Player. Anteriore e posteriore sincronizzate.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Come guardare su PC e Mac i video della dashcam Thinkware"
-description: "Thinkware divide i video in cartelle come cont_rec, evt_rec e parking_rec. Ecco come vedere tutto su un’unica linea temporale, anteriore e posteriore insieme, nel browser."
+description: Thinkware divide i video tra cont_rec, evt_rec e parking_rec. Come vedere tutto su un’unica timeline, anteriore e posteriore insieme, nel browser.
 date: 2026-10-29
 ---
 

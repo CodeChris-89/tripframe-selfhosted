@@ -1,6 +1,6 @@
 ---
-title: Dashcam à noite: como conseguir um vídeo mais nítido no escuro
-description: Por que as imagens da dashcam ficam granuladas ou estouradas à noite, o que realmente ajuda (sensor, HDR/WDR, vidro limpo, posição) e como conferir se a placa está legível.
+title: Dashcam à noite: vídeo mais nítido no escuro
+description: Por que o vídeo noturno fica granulado ou estourado, o que realmente ajuda (sensor, HDR, vidro limpo, posição) e como checar uma placa.
 date: 2026-11-07
 ---
 

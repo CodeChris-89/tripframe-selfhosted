@@ -1,6 +1,6 @@
 ---
-title: Filtro polarizzatore per dashcam (CPL): elimina i riflessi sul parabrezza?
-description: Un filtro polarizzatore circolare può eliminare i riflessi del cruscotto dai video della dashcam. Come funziona un CPL, quando aiuta, quando danneggia e come montarlo e verificare il risultato.
+title: Filtro CPL per dashcam: elimina i riflessi?
+description: Un filtro polarizzatore circolare elimina i riflessi del cruscotto dal video. Come funziona un CPL, quando aiuta o peggiora e come regolarlo.
 date: 2026-11-21
 ---
 

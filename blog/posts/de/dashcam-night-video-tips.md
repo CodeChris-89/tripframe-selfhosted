@@ -1,6 +1,6 @@
 ---
 title: Dashcam bei Nacht: so wird das Video im Dunkeln klarer
-description: Warum Dashcam-Aufnahmen nachts körnig oder überbelichtet sind, was wirklich hilft (Sensor, HDR/WDR, saubere Scheibe, Platzierung) und wie du prüfst, ob ein Kennzeichen lesbar ist.
+description: Warum Nachtaufnahmen körnig oder überbelichtet sind, was wirklich hilft (Sensor, HDR, saubere Scheibe, Position) und wie du Kennzeichen prüfst.
 date: 2026-11-07
 ---
 

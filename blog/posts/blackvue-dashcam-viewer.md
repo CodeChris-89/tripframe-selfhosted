@@ -1,6 +1,6 @@
 ---
 title: How to view BlackVue dashcam footage without BlackVue Viewer
-description: Watch BlackVue DR970X, DR770X and DR900X recordings on any computer, with normal, event and parking clips sorted and front and rear in sync. No install needed.
+description: Watch BlackVue DR970X, DR770X and DR900X recordings on any computer: clips sorted by type, front and rear in sync. No install needed.
 date: 2026-10-29
 ---
 

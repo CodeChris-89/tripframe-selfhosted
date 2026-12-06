@@ -1,6 +1,6 @@
 ---
 title: "Como ver as gravações da Garmin Dash Cam no PC ou no Mac"
-description: "As dashcams da Garmin salvam arquivos com nomes curtos e sem data. Veja como assistir às gravações das linhas Mini, 47, 57, 67W e X no computador, organizadas pela data em que foram feitas."
+description: Dashcams Garmin usam nomes curtos sem data. Veja como assistir às gravações de Mini, 47, 57, 67W e série X no computador, em ordem de horário.
 date: 2026-10-29
 ---
 

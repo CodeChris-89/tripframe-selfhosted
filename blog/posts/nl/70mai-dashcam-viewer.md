@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je 70mai-dashcambeelden op een pc of Mac
-description: De 70mai-app werkt alleen op je telefoon. Zo bekijk je beelden van de A810, A510, A500S en M500 op een computer, met normale, event- en parkeeropnames netjes gesorteerd.
+description: De 70mai-app werkt alleen op je telefoon. Zo bekijk je beelden van de A810, A510, A500S en M500 op een computer, netjes gesorteerd.
 date: 2026-10-29
 ---
 

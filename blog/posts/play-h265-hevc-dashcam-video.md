@@ -1,6 +1,6 @@
 ---
 title: How to play H.265 (HEVC) dashcam video on Windows and Mac
-description: Black screen, sound only, or "this file can't be played"? Your dashcam probably records in H.265. Here is how to play it in Edge, Chrome, Safari and VLC, or avoid it altogether.
+description: Black screen or sound only? Your dashcam probably records in H.265. How to play it in Edge, Chrome, Safari and VLC, or avoid it altogether.
 date: 2026-10-29
 ---
 

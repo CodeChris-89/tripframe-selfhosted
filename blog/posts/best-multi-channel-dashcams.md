@@ -1,6 +1,6 @@
 ---
 title: The best multi-channel dashcams of 2026 (3 and 4 cameras)
-description: Rideshare drivers, taxis and families want more than front and rear. These three- and four-channel dashcams cover the road, the cabin and the sides of the car.
+description: Rideshare drivers, taxis and families want more than front and rear. Three- and four-channel dashcams that cover the road, cabin and sides.
 date: 2026-10-29
 ---
 

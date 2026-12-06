@@ -1,6 +1,6 @@
 ---
-title: So spielst du H.265-(HEVC-)Dashcam-Videos unter Windows und Mac ab
-description: Schwarzer Bildschirm, nur Ton oder „Diese Datei kann nicht abgespielt werden"? Deine Dashcam nimmt wahrscheinlich in H.265 auf. So spielst du es in Edge, Chrome, Safari und VLC ab oder umgehst das Problem ganz.
+title: H.265-(HEVC-)Dashcam-Videos unter Windows und Mac abspielen
+description: Schwarzes Bild oder nur Ton? Deine Dashcam filmt wohl in H.265. So spielst du es in Edge, Chrome, Safari und VLC ab, oder vermeidest es ganz.
 date: 2026-10-29
 ---
 

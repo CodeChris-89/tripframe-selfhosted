@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Garmin Dash Cam-beelden op een pc of Mac
-description: Garmin-dashcams slaan bestanden op met korte namen zonder datum. Zo bekijk je beelden van de Mini, 47, 57, 67W en X-serie op een computer, gesorteerd op opnametijd.
+description: Garmin-dashcams geven bestanden korte namen zonder datum. Zo bekijk je Mini-, 47-, 57-, 67W- en X-beelden op een computer, op tijd gesorteerd.
 date: 2026-10-29
 ---
 

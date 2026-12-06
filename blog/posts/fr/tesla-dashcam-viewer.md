@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos TeslaCam et du mode Sentinelle sur votre ordinateur
-description: Le lecteur intégré de la Tesla suffit pour un coup d’œil rapide. Pour parcourir RecentClips, SavedClips et SentryClips sur PC ou Mac, avant et arrière synchronisés, utilisez votre navigateur.
+title: Visionner les vidéos TeslaCam et Sentinelle sur ordinateur
+description: Le lecteur du Tesla suffit pour un coup d’œil. Pour parcourir RecentClips, SavedClips et SentryClips sur PC ou Mac, utilisez le navigateur.
 date: 2026-10-29
 ---
 

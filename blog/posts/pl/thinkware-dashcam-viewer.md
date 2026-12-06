@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Thinkware na PC i Macu
-description: Thinkware dzieli nagrania na foldery takie jak cont_rec, evt_rec i parking_rec. Oto jak zobaczyć wszystko na jednej osi czasu, z kamerą przednią i tylną razem, w przeglądarce.
+title: Jak obejrzeć nagrania z kamery Thinkware na PC i Macu
+description: Thinkware dzieli nagrania na cont_rec, evt_rec i parking_rec. Jak zobaczyć wszystko na jednej osi czasu, przód i tył razem, w przeglądarce.
 date: 2026-10-29
 ---
 

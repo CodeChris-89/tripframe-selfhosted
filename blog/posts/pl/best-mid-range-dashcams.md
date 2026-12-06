@@ -1,6 +1,6 @@
 ---
 title: Najlepsze kamery samochodowe średniej półki 2026 roku
-description: W przedziale 150-300 dolarów dostajesz kamery przednią i tylną w 4K lub ostrym 2K, GPS i prawdziwy tryb parkingowy. Oto kamery samochodowe, które dają najwięcej za pieniądze.
+description: Za 150–300 $ dostajesz 4K lub ostre 2K z przodu i z tyłu, GPS i porządny tryb parkingowy. Kamery, które dają najwięcej za swoją cenę.
 date: 2026-10-29
 ---
 

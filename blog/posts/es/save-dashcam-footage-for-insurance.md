@@ -1,6 +1,6 @@
 ---
-title: "Cómo guardar las grabaciones de la dashcam para el seguro o la policía"
-description: "Tras un choque o un casi accidente, la cámara sobrescribirá tus grabaciones en cuestión de horas. Cómo asegurar los clips adecuados, conservar los originales intactos y compartirlos de un modo que las aseguradoras acepten."
+title: Guardar grabaciones de dashcam para el seguro o la policía
+description: Tras un accidente, la cámara sobrescribe tus grabaciones en horas. Cómo asegurar los clips correctos, conservar los originales y enviarlos al seguro.
 date: 2026-10-29
 ---
 

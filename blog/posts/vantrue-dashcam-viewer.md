@@ -1,6 +1,6 @@
 ---
 title: How to view Vantrue dashcam footage on your computer
-description: Vantrue's N4 Pro, N5 and E-series record up to four cameras at once. Here is how to watch all of them on a PC or Mac, sorted by day and time, without extra software.
+description: Vantrue's N4 Pro, N5 and E-series record up to four cameras. How to watch them all on a PC or Mac, sorted by day and time, without extra software.
 date: 2026-10-29
 ---
 

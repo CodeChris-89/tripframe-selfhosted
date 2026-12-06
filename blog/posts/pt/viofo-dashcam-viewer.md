@@ -1,6 +1,6 @@
 ---
 title: "Como ver as gravações da dashcam Viofo no computador"
-description: "O app da Viofo foi feito para o celular. Veja como assistir às gravações da A119, A129, A139, A229 e A329 no PC ou no Mac, com dianteira e traseira sincronizadas e a rota de GPS em um mapa."
+description: O app da Viofo é feito para o celular. Como ver gravações de A119, A129, A139, A229 e A329 no PC ou Mac, frente e traseira sincronizadas.
 date: 2026-10-29
 ---
 

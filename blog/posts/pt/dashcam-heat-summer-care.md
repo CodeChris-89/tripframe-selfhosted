@@ -1,6 +1,6 @@
 ---
 title: Dashcam e calor: como proteger a sua câmera no verão
-description: Um carro estacionado ao sol fica bem mais quente do que o tempo indica. Por que o calor mata dashcams e cartões SD, supercapacitor ou bateria, e hábitos simples que ajudam.
+description: Um carro ao sol esquenta bem mais do que a previsão diz. Por que o calor estraga dashcams e cartões SD, supercapacitor ou bateria, e o que ajuda.
 date: 2026-11-14
 ---
 

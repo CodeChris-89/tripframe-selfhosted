@@ -1,6 +1,6 @@
 ---
 title: How often should you format your dashcam's SD card?
-description: Loop recording does not mean you never have to format. How often to format a dashcam card, why to do it in the camera, and the signs that a card is wearing out.
+description: Loop recording does not mean you never format. How often to format a dashcam card, why in the camera, and signs a card is wearing out.
 date: 2026-10-29
 ---
 

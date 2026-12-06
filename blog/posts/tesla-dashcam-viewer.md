@@ -1,6 +1,6 @@
 ---
-title: How to view TeslaCam and Sentry Mode footage on your computer
-description: Tesla's in-car viewer is fine for a quick look. To go through RecentClips, SavedClips and SentryClips on a PC or Mac, front and rear in sync, use your browser.
+title: How to view TeslaCam and Sentry Mode footage on a computer
+description: Tesla's in-car viewer is fine for a quick look. To go through RecentClips, SavedClips and SentryClips on a PC or Mac, use your browser.
 date: 2026-10-29
 ---
 

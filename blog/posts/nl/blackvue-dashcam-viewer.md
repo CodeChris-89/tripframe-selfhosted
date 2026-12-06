@@ -1,6 +1,6 @@
 ---
 title: BlackVue-dashcambeelden bekijken zonder BlackVue Viewer
-description: Bekijk opnames van de BlackVue DR970X, DR770X en DR900X op elke computer, met normale, event- en parkeeropnames gesorteerd en voor en achter synchroon. Niets te installeren.
+description: Bekijk opnames van de BlackVue DR970X, DR770X en DR900X op elke computer: clips gesorteerd, voor en achter synchroon. Niets te installeren.
 date: 2026-10-29
 ---
 

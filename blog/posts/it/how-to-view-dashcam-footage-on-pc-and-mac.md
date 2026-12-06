@@ -1,6 +1,6 @@
 ---
 title: "Come guardare i video della dashcam su PC o Mac"
-description: "Una guida passo passo per estrarre i video da qualsiasi dashcam e guardarli su Windows o macOS, con le telecamere anteriore e posteriore insieme e le clip nell’ordine giusto."
+description: Passo dopo passo: scarica i video da qualsiasi dashcam e guardali su Windows o macOS, anteriore e posteriore insieme e le clip in ordine.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "As melhores dashcams econômicas de 2026"
-description: "Boas dashcams não custam mais uma fortuna. Estas são as câmeras de até cerca de $120 que gravam imagens nítidas e confiáveis, e o que você deixa de ter em relação aos modelos mais caros."
+description: Uma boa dashcam não custa mais uma fortuna. As melhores por menos de uns US$ 120 com vídeo nítido, e o que você perde frente às mais caras.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Dashcam einbauen: Position, Kabel und festes Anschließen
-description: Wo man eine Dashcam anbringt, wie man das Kabel versteckt und wann sich der Festeinbau lohnt. Eine praktische Anleitung, dazu die Kontrolle am Computer, ob die Kamera sieht, was sie soll.
+description: Wo du die Dashcam montierst, wie du das Kabel versteckst und wann du sie fest anschließt. Ein praktischer Leitfaden, plus Kontrolle am Computer.
 date: 2026-10-31
 ---
 

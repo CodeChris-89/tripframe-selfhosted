@@ -1,6 +1,6 @@
 ---
-title: "Cómo ver las grabaciones de una dashcam BlackVue sin BlackVue Viewer"
-description: "Mira las grabaciones de BlackVue DR970X, DR770X y DR900X en cualquier ordenador, con los clips normales, de evento y de aparcamiento ordenados y la delantera y la trasera sincronizadas. Sin instalar nada."
+title: Cómo ver grabaciones BlackVue sin BlackVue Viewer
+description: Mira las grabaciones de las BlackVue DR970X, DR770X y DR900X en cualquier ordenador: clips ordenados, delantera y trasera sincronizadas.
 date: 2026-10-29
 ---
 

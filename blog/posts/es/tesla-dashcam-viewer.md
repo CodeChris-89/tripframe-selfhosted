@@ -1,6 +1,6 @@
 ---
-title: "Cómo ver las grabaciones de TeslaCam y del Sentry Mode en tu ordenador"
-description: "El visor del coche de Tesla sirve para echar un vistazo rápido. Para revisar RecentClips, SavedClips y SentryClips en un PC o Mac, con delantera y trasera sincronizadas, usa tu navegador."
+title: Ver grabaciones de TeslaCam y Sentry Mode en el ordenador
+description: El visor del Tesla sirve para un vistazo rápido. Para revisar RecentClips, SavedClips y SentryClips en PC o Mac, usa tu navegador.
 date: 2026-10-29
 ---
 

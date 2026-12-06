@@ -1,6 +1,6 @@
 ---
-title: Filtre polarisant (CPL) pour dashcam : réduit-il les reflets du pare-brise ?
-description: Un filtre polarisant circulaire peut supprimer les reflets du tableau de bord sur la vidéo d'une dashcam. Comment fonctionne un CPL, quand il aide, quand il gêne, et comment l'installer et vérifier le résultat.
+title: Filtre CPL pour dashcam : moins de reflets ?
+description: Un filtre polarisant circulaire retire les reflets du tableau de bord. Comment fonctionne un CPL, quand il aide ou gêne, et comment le régler.
 date: 2026-11-21
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Dashcam de noche: cómo conseguir un vídeo más nítido en la oscuridad
-description: Por qué las grabaciones de dashcam salen con grano o sobreexpuestas de noche, qué ayuda de verdad (sensor, HDR/WDR, cristal limpio, colocación) y cómo comprobar si una matrícula se lee.
+title: Dashcam de noche: vídeo más nítido en la oscuridad
+description: Por qué el vídeo nocturno sale granulado o quemado, qué ayuda de verdad (sensor, HDR, cristal limpio, colocación) y cómo comprobar una matrícula.
 date: 2026-11-07
 ---
 

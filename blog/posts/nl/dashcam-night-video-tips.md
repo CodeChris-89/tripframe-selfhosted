@@ -1,6 +1,6 @@
 ---
-title: Dashcam-opnames 's nachts: zo krijg je helderder beeld in het donker
-description: Waarom dashcambeelden 's nachts korrelig of overbelicht zijn, wat echt helpt (sensor, HDR/WDR, schone ruit, plaatsing) en hoe je controleert of een kenteken leesbaar is.
+title: Dashcam 's nachts: helderder beeld in het donker
+description: Waarom nachtbeelden korrelig of overbelicht zijn, wat echt helpt (sensor, HDR, schone ruit, plaatsing) en hoe je checkt of een kenteken leesbaar is.
 date: 2026-11-07
 ---
 

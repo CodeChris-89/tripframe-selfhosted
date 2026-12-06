@@ -1,6 +1,6 @@
 ---
-title: "Cómo ver las grabaciones de una dashcam Vantrue en tu ordenador"
-description: "Las N4 Pro, N5 y serie E de Vantrue graban hasta cuatro cámaras a la vez. Así puedes verlas todas en un PC o Mac, ordenadas por día y hora, sin software adicional."
+title: Cómo ver grabaciones de una dashcam Vantrue en el ordenador
+description: Las Vantrue N4 Pro, N5 y serie E graban hasta cuatro cámaras. Cómo verlas todas en PC o Mac, por día y hora, sin programas extra.
 date: 2026-10-29
 ---
 

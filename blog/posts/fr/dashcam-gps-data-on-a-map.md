@@ -1,6 +1,6 @@
 ---
 title: Comment voir les données GPS de votre dashcam sur une carte
-description: La plupart des dashcams avec GPS cachent la position et la vitesse dans le fichier vidéo. Où elles sont stockées, quelle marque utilise quel format et comment voir le trajet à côté de la vidéo.
+description: La plupart des dashcams cachent position GPS et vitesse dans la vidéo. Où elles sont, quel format chaque marque utilise et comment voir le trajet.
 date: 2026-10-29
 updated: 2026-10-30
 ---

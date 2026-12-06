@@ -1,6 +1,6 @@
 ---
 title: Najlepsze karty SD do kamer samochodowych w 2026 roku
-description: Kamera samochodowa zapisuje na karcie bez przerwy, więc zwykłe karty szybko się zużywają. Oto wytrzymałe karty microSD, które posłużą długo, oraz ile pojemności potrzebujesz dla swojej kamery.
+description: Kamera zapisuje bez przerwy, więc zwykłe karty szybko się zużywają. Wytrzymałe karty microSD, które dają radę, i ile pojemności potrzebujesz.
 date: 2026-10-29
 ---
 

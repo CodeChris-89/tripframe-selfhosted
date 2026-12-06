@@ -1,6 +1,6 @@
 ---
 title: De beste SD-kaarten voor dashcams in 2026
-description: Een dashcam schrijft non-stop naar zijn kaart, dus gewone kaarten slijten snel. Deze high-endurance microSD-kaarten gaan lang mee, plus hoeveel capaciteit je voor jouw camera nodig hebt.
+description: Een dashcam schrijft non-stop, dus gewone kaarten slijten snel. De high-endurance microSD-kaarten die het volhouden, en hoeveel opslag je nodig hebt.
 date: 2026-10-29
 ---
 

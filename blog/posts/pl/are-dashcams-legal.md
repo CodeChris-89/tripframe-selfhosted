@@ -1,6 +1,6 @@
 ---
-title: Czy kamery samochodowe są legalne? Praktyczny przewodnik po krajach
-description: Kamery samochodowe są legalne w większości krajów, ale zasady dotyczące montażu, dźwięku, prywatności i udostępniania są różne. Jasny przegląd tego, co sprawdzić przed nagrywaniem lub publikacją.
+title: Czy kamery samochodowe są legalne? Przewodnik po krajach
+description: Kamery samochodowe są legalne prawie wszędzie, ale zasady montażu, dźwięku, prywatności i publikacji się różnią. Co sprawdzić przed nagrywaniem.
 date: 2026-11-28
 ---
 

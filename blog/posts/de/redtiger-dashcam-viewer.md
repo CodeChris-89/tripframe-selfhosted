@@ -1,6 +1,6 @@
 ---
-title: So siehst du Redtiger-Dashcam-Aufnahmen auf deinem Computer an
-description: Redtigers F7N und andere Budget-4K-Dashcams sind Bestseller. So schaust du die Aufnahmen am PC oder Mac an, Front und Heck synchron, mit der GPS-Route, wo verfügbar.
+title: Redtiger-Dashcam-Aufnahmen am Computer ansehen
+description: Die Redtiger F7N und andere günstige 4K-Dashcams sind Bestseller. So siehst du die Aufnahmen am PC oder Mac, vorn und hinten synchron, mit GPS-Route.
 date: 2026-10-29
 ---
 

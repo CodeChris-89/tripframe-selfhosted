@@ -1,6 +1,6 @@
 ---
 title: Jak obejrzeć nagrania TeslaCam i trybu Sentry na komputerze
-description: Przeglądarka w samochodzie Tesli wystarczy do szybkiego rzutu oka. Aby przejrzeć RecentClips, SavedClips i SentryClips na PC lub Macu, z kamerami przednią i tylną w synchronizacji, użyj przeglądarki internetowej.
+description: Przeglądarka w Tesli wystarczy na szybki podgląd. Aby przejrzeć RecentClips, SavedClips i SentryClips na PC lub Macu, użyj przeglądarki.
 date: 2026-10-29
 ---
 

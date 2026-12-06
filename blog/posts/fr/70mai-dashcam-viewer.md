@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam 70mai sur PC ou Mac
-description: L’application 70mai ne fonctionne que sur téléphone. Voici comment regarder les vidéos des A810, A510, A500S et M500 sur un ordinateur, avec les clips normaux, d’événement et de stationnement triés.
+title: Visionner les vidéos d’une dashcam 70mai sur PC ou Mac
+description: L’app 70mai ne fonctionne que sur téléphone. Voici comment regarder les vidéos A810, A510, A500S et M500 sur ordinateur, bien triées.
 date: 2026-10-29
 ---
 

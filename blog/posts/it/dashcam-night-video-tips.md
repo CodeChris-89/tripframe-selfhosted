@@ -1,6 +1,6 @@
 ---
 title: Dashcam di notte: come ottenere video più nitidi al buio
-description: Perché le riprese della dashcam di notte sono sgranate o bruciate, cosa aiuta davvero (sensore, HDR/WDR, vetro pulito, posizione) e come verificare che una targa sia leggibile.
+description: Perché i video notturni sono sgranati o bruciati, cosa aiuta davvero (sensore, HDR, vetro pulito, posizione) e come verificare una targa.
 date: 2026-11-07
 ---
 

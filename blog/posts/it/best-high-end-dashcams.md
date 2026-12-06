@@ -1,6 +1,6 @@
 ---
 title: "Le migliori dashcam di fascia alta del 2026"
-description: "Le dashcam premium aggiungono accesso al cloud, modalità parcheggio con radar, 4K a 60 fotogrammi al secondo e app curate. Ecco quelle che valgono il prezzo, e per chi."
+description: Le dashcam top di gamma aggiungono cloud, parcheggio radar e 4K a 60 fps. I modelli che valgono il prezzo, e per chi sono.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Alternatieven voor de dashcam-apps van merken (Viofo, 70mai, BlackVue en meer)
-description: Dashcam-apps van merken zijn gemaakt voor telefoons en voor één merk. Dit zijn de alternatieven om beelden op een computer te bekijken, voor alle merken, zonder wifi-overdracht.
+title: Alternatieven voor dashcam-apps (Viofo, 70mai en meer)
+description: Dashcam-apps zijn gemaakt voor de telefoon en één merk. De alternatieven om beelden op een computer te bekijken, van elk merk, zonder wifi.
 date: 2026-10-29
 ---
 

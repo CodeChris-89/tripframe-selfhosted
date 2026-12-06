@@ -1,6 +1,6 @@
 ---
 title: Tryb parkingowy w kamerach samochodowych wyjaśniony
-description: Wykrywanie ruchu, wykrywanie uderzeń, poklatkowy i radar: co robią tryby parkingowe, jak je zasilać bez rozładowanego akumulatora i jak potem znaleźć klipy.
+description: Ruch, uderzenie, poklatkowo i radar: co robią tryby parkingowe, jak je zasilać bez rozładowania akumulatora i jak potem znaleźć klipy.
 date: 2026-10-29
 ---
 

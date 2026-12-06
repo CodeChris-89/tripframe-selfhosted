@@ -1,6 +1,6 @@
 ---
 title: Dashcam e caldo: come proteggere la telecamera in estate
-description: Un'auto parcheggiata al sole diventa molto più calda di quanto dica il meteo. Perché il caldo rovina dashcam e schede SD, supercondensatore o batteria, e abitudini semplici che aiutano.
+description: Un’auto al sole si scalda molto più di quanto dica il meteo. Perché il caldo danneggia dashcam e schede SD, supercondensatore o batteria.
 date: 2026-11-14
 ---
 

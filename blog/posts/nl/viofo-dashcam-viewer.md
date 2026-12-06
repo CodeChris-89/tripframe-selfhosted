@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Viofo-dashcambeelden op je computer
-description: De eigen app van Viofo is gemaakt voor je telefoon. Zo bekijk je beelden van de A119, A129, A139, A229 en A329 op een pc of Mac, voor en achter synchroon, met de GPS-route op een kaart.
+description: De Viofo-app is gemaakt voor je telefoon. Zo bekijk je A119-, A129-, A139-, A229- en A329-beelden op pc of Mac, voor en achter synchroon, met GPS.
 date: 2026-10-29
 ---
 

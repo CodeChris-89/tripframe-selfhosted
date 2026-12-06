@@ -1,6 +1,6 @@
 ---
 title: How to save dashcam footage for insurance or the police
-description: After a crash or near miss, the camera will overwrite your footage within hours. Here is how to secure the right clips, keep the originals intact, and share them in a form insurers accept.
+description: After a crash the camera overwrites footage within hours. How to secure the right clips, keep the originals and share them in a form insurers accept.
 date: 2026-10-29
 ---
 

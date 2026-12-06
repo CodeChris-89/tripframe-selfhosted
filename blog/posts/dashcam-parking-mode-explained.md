@@ -1,6 +1,6 @@
 ---
 title: Dashcam parking mode explained
-description: Motion detection, impact detection, time-lapse and radar: what the parking modes do, how to power them without a flat battery, and how to find the clips afterwards.
+description: Motion, impact, time-lapse and radar: what dashcam parking modes do, how to power them without a flat battery, and how to find the clips.
 date: 2026-10-29
 ---
 

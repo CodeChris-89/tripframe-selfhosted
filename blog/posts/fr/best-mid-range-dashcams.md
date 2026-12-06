@@ -1,6 +1,6 @@
 ---
 title: Les meilleures dashcams de milieu de gamme de 2026
-description: Entre 150 et 300 $, vous avez des caméras avant et arrière en 4K ou en 2K nettes, du GPS et un vrai mode stationnement. Ce sont les dashcams qui offrent le plus pour le prix.
+description: Entre 150 et 300 $ : 4K ou 2K nette avant et arrière, GPS et vrai mode parking. Les dashcams au meilleur rapport qualité-prix.
 date: 2026-10-29
 ---
 

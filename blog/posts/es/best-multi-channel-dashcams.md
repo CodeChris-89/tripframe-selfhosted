@@ -1,6 +1,6 @@
 ---
 title: "Las mejores dashcams multicanal de 2026 (3 y 4 cámaras)"
-description: "Los conductores de VTC, los taxis y las familias quieren algo más que delantera y trasera. Estas dashcams de tres y cuatro canales cubren la carretera, el habitáculo y los laterales del coche."
+description: Conductores de VTC, taxis y familias quieren más que delante y detrás. Dashcams de tres y cuatro canales para la carretera, el interior y los lados.
 date: 2026-10-29
 ---
 

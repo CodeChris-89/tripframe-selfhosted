@@ -1,6 +1,6 @@
 ---
-title: Filtro polarizador para dashcam (CPL): ele reduz o reflexo no para-brisa?
-description: Um filtro polarizador circular pode eliminar os reflexos do painel nos vídeos da dashcam. Como um CPL funciona, quando ajuda, quando atrapalha e como instalar e conferir o resultado.
+title: Filtro CPL para dashcam: reduz o reflexo no para-brisa?
+description: Um filtro polarizador circular tira os reflexos do painel do vídeo. Como funciona um CPL, quando ajuda ou atrapalha e como ajustá-lo.
 date: 2026-11-21
 ---
 

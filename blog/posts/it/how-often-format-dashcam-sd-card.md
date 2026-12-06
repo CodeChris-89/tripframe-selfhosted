@@ -1,6 +1,6 @@
 ---
 title: "Ogni quanto formattare la scheda SD della dashcam?"
-description: "La registrazione in loop non significa che non serva mai formattare. Ogni quanto formattare la scheda della dashcam, perché farlo nella telecamera e i segnali che una scheda si sta consumando."
+description: La registrazione in loop non evita la formattazione. Ogni quanto formattare la scheda, perché nella dashcam e i segni di usura.
 date: 2026-10-29
 ---
 

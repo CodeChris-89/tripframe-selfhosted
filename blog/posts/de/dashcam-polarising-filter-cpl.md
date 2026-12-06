@@ -1,6 +1,6 @@
 ---
-title: Dashcam-Polfilter (CPL): Hilft er gegen Spiegelungen in der Windschutzscheibe?
-description: Ein zirkularer Polfilter kann Spiegelungen des Armaturenbretts aus Dashcam-Videos entfernen. So funktioniert ein CPL, wann er hilft, wann er stört und wie du ihn einstellst und das Ergebnis prüfst.
+title: Dashcam-Polfilter (CPL): weniger Spiegelungen?
+description: Ein Zirkular-Polfilter entfernt Spiegelungen des Armaturenbretts. Wie ein CPL wirkt, wann er hilft oder schadet und wie du ihn einstellst.
 date: 2026-11-21
 ---
 

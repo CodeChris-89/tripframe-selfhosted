@@ -1,6 +1,6 @@
 ---
-title: "Cómo ver las grabaciones de una dashcam Thinkware en PC y Mac"
-description: "Thinkware reparte las grabaciones en carpetas como cont_rec, evt_rec y parking_rec. Así puedes verlas todas en una sola línea de tiempo, con delantera y trasera juntas, en tu navegador."
+title: Cómo ver grabaciones de una dashcam Thinkware en PC y Mac
+description: Thinkware reparte las grabaciones entre cont_rec, evt_rec y parking_rec. Cómo verlo todo en una línea de tiempo, en el navegador.
 date: 2026-10-29
 ---
 

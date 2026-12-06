@@ -1,6 +1,6 @@
 ---
-title: Cómo instalar una dashcam: colocación, cables y conexión fija
-description: Dónde montar una dashcam, cómo esconder el cable y cuándo conectarla a la caja de fusibles. Una guía práctica, y cómo comprobar en el ordenador que la cámara ve lo que debe ver.
+title: Cómo instalar una dashcam: colocación, cables y conexión
+description: Dónde montar una dashcam, cómo ocultar el cable y cuándo conectarla fija. Una guía práctica, y cómo comprobar lo que ve tu cámara.
 date: 2026-10-31
 ---
 

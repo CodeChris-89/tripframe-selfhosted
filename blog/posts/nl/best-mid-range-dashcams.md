@@ -1,6 +1,6 @@
 ---
 title: De beste dashcams uit het middensegment van 2026
-description: Tussen $150 en $300 krijg je 4K- of scherpe 2K-camera's voor en achter, GPS en een echte parkeermodus. Dit zijn de dashcams die het meeste bieden voor het geld.
+description: Tussen 150 en 300 dollar krijg je 4K of scherpe 2K voor en achter, GPS en een echte parkeermodus. De dashcams die het meeste bieden voor je geld.
 date: 2026-10-29
 ---
 

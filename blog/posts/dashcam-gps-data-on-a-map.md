@@ -1,6 +1,6 @@
 ---
 title: How to see dashcam GPS data on a map
-description: Most dashcams with GPS hide the position and speed inside the video file. Here is where it is stored, which brands use which format, and how to see the route next to the video.
+description: Most dashcams hide GPS position and speed inside the video file. Where it is stored, which brands use which format, and how to see the route.
 date: 2026-10-29
 updated: 2026-10-30
 ---

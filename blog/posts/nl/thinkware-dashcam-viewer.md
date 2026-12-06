@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Thinkware-dashcambeelden op pc en Mac
-description: Thinkware verdeelt beelden over mappen als cont_rec, evt_rec en parking_rec. Zo zie je alles op één tijdlijn, voor en achter samen, in je browser.
+description: Thinkware verdeelt beelden over cont_rec, evt_rec en parking_rec. Zo zie je alles op één tijdlijn, voor en achter samen, in je browser.
 date: 2026-10-29
 ---
 

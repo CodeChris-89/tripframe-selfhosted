@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Nextbase-dashcambeelden op je computer
-description: Speel opnames van de Nextbase 622GW, 522GW, 422GW en Piqo af op een pc of Mac zonder de MyNextbase Player. Voor- en achtercamera synchroon, gesorteerd op dag en tijd.
+description: Speel opnames van de Nextbase 622GW, 522GW, 422GW en Piqo af op pc of Mac zonder MyNextbase Player. Voor en achter synchroon, op dag en tijd.
 date: 2026-10-29
 ---
 

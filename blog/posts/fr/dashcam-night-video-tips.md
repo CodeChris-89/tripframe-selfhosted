@@ -1,6 +1,6 @@
 ---
-title: Dashcam de nuit : comment obtenir une vidéo plus nette dans le noir
-description: Pourquoi les images de dashcam sont granuleuses ou surexposées la nuit, ce qui aide vraiment (capteur, HDR/WDR, pare-brise propre, emplacement) et comment vérifier qu'une plaque est lisible.
+title: Dashcam de nuit : une vidéo plus nette dans le noir
+description: Pourquoi les vidéos de nuit sont granuleuses ou surexposées, ce qui aide (capteur, HDR, vitre propre, position) et comment vérifier une plaque.
 date: 2026-11-07
 ---
 

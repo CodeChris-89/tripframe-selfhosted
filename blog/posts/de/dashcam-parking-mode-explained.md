@@ -1,6 +1,6 @@
 ---
 title: Dashcam-Parkmodus erklärt
-description: Bewegungserkennung, Aufprallerkennung, Zeitraffer und Radar: Was die Parkmodi leisten, wie du sie ohne leere Batterie mit Strom versorgst und wie du die Clips danach findest.
+description: Bewegung, Aufprall, Zeitraffer und Radar: was die Parkmodi tun, wie du sie ohne leere Batterie versorgst und wie du die Clips danach findest.
 date: 2026-10-29
 ---
 

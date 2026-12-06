@@ -1,6 +1,6 @@
 ---
 title: De beste multikanaal-dashcams van 2026 (3 en 4 camera's)
-description: Taxichauffeurs, ritdelers en gezinnen willen meer dan voor en achter. Deze dashcams met drie of vier kanalen dekken de weg, de cabine en de zijkanten van de auto.
+description: Taxi- en ridesharechauffeurs en gezinnen willen meer dan voor en achter. Dashcams met drie en vier kanalen voor de weg, het interieur en de zijkanten.
 date: 2026-10-29
 ---
 

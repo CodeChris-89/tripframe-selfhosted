@@ -1,6 +1,6 @@
 ---
 title: Zo bewaar je dashcambeelden voor verzekering of politie
-description: Na een ongeluk of bijna-ongeluk overschrijft de camera je beelden binnen een paar uur. Zo zet je de juiste opnames veilig, houd je de originelen intact en deel je ze in een vorm die verzekeraars accepteren.
+description: Na een aanrijding overschrijft de camera beelden binnen uren. Zo bewaar je de juiste clips, houd je originelen intact en deel je ze met je verzekeraar.
 date: 2026-10-29
 ---
 

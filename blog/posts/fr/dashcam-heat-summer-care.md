@@ -1,6 +1,6 @@
 ---
 title: Dashcam et chaleur : comment protéger votre caméra en été
-description: Une voiture garée au soleil devient bien plus chaude que la météo ne le laisse croire. Pourquoi la chaleur tue les dashcams et cartes SD, supercondensateur ou batterie, et gestes simples.
+description: Une voiture au soleil chauffe bien plus que la météo ne le dit. Pourquoi la chaleur tue dashcams et cartes SD, supercondensateur ou batterie.
 date: 2026-11-14
 ---
 

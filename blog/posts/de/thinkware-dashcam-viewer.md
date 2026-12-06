@@ -1,6 +1,6 @@
 ---
 title: So siehst du Thinkware-Dashcam-Aufnahmen am PC und Mac an
-description: Thinkware verteilt Aufnahmen auf Ordner wie cont_rec, evt_rec und parking_rec. So siehst du alles auf einer Zeitleiste, Front und Heck zusammen, in deinem Browser.
+description: Thinkware verteilt Aufnahmen auf cont_rec, evt_rec und parking_rec. So siehst du alles auf einer Zeitleiste, vorn und hinten zusammen, im Browser.
 date: 2026-10-29
 ---
 

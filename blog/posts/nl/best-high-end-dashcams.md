@@ -1,6 +1,6 @@
 ---
 title: De beste high-end dashcams van 2026
-description: Premium dashcams bieden cloudtoegang, radar-parkeermodus, 4K met 60 beelden per seconde en verfijnde apps. Dit zijn de modellen die hun geld waard zijn, en voor wie ze bedoeld zijn.
+description: Topdashcams bieden cloudtoegang, radar-parkeermodus en 4K op 60 fps. De dure modellen die hun geld waard zijn, en voor wie ze zijn.
 date: 2026-10-29
 ---
 

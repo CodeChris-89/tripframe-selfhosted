@@ -1,6 +1,6 @@
 ---
 title: ¿Son legales las dashcams? Guía práctica por países
-description: Las dashcams son legales en la mayoría de países, pero las normas sobre colocación, audio, privacidad y difusión varían. Un resumen claro de qué revisar antes de grabar o publicar.
+description: Las dashcams son legales casi en todas partes, pero cambian las normas de colocación, audio, privacidad y difusión. Qué revisar antes de grabar.
 date: 2026-11-28
 ---
 

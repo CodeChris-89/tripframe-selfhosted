@@ -1,6 +1,6 @@
 ---
 title: Dashcam heat: how to protect your camera in summer
-description: A car parked in the sun can get far hotter than the weather says. Why heat kills dashcams and SD cards, supercapacitor versus battery, and simple habits that help.
+description: A car in the sun gets far hotter than the weather says. Why heat kills dashcams and SD cards, supercapacitor versus battery, and habits that help.
 date: 2026-11-14
 ---
 

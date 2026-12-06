@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Vantrue na komputerze
-description: Vantrue N4 Pro, N5 i seria E nagrywają jednocześnie nawet z czterech kamer. Oto jak obejrzeć je wszystkie na PC lub Macu, posortowane według dnia i godziny, bez dodatkowego oprogramowania.
+title: Jak obejrzeć nagrania z kamery Vantrue na komputerze
+description: Vantrue N4 Pro, N5 i seria E nagrywają nawet cztery kamery. Jak oglądać je wszystkie na PC lub Macu, według dnia i godziny, bez dodatków.
 date: 2026-10-29
 ---
 

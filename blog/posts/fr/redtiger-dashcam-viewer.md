@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam Redtiger sur votre ordinateur
-description: La F7N de Redtiger et les autres dashcams 4K d’entrée de gamme sont des best-sellers. Voici comment regarder les vidéos sur PC ou Mac, avant et arrière synchronisés, avec l’itinéraire GPS quand il est disponible.
+title: Visionner les vidéos d’une dashcam Redtiger sur ordinateur
+description: La Redtiger F7N et d’autres dashcams 4K abordables cartonnent. Comment voir les vidéos sur PC ou Mac, avant et arrière synchronisés, avec le GPS.
 date: 2026-10-29
 ---
 

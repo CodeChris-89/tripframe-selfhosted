@@ -1,6 +1,6 @@
 ---
 title: So siehst du Viofo-Dashcam-Aufnahmen auf deinem Computer an
-description: Viofos eigene App ist für dein Smartphone gebaut. So schaust du Aufnahmen von A119, A129, A139, A229 und A329 am PC oder Mac an, Front und Heck synchron, mit der GPS-Route auf einer Karte.
+description: Die Viofo-App ist fürs Handy gemacht. So siehst du Aufnahmen von A119, A129, A139, A229 und A329 am PC oder Mac, vorn und hinten synchron.
 date: 2026-10-29
 ---
 

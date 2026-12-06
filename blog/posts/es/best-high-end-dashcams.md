@@ -1,6 +1,6 @@
 ---
 title: "Las mejores dashcams de gama alta de 2026"
-description: "Las dashcams premium añaden acceso a la nube, modo aparcamiento con radar, 4K a 60 fotogramas por segundo y apps pulidas. Estas son las que merecen la pena y para quién son."
+description: Las dashcams de gama alta añaden nube, aparcamiento por radar y 4K a 60 fps. Los modelos que merecen la pena, y para quién son.
 date: 2026-10-29
 ---
 

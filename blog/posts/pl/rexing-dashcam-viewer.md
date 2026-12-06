@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Rexing na PC lub Macu
-description: Kamery samochodowe Rexing są przystępne cenowo i szeroko sprzedawane w internecie. Oto jak obejrzeć nagrania z modeli V1, V5 i serii S na komputerze, posortowane według dnia i godziny, z kamerą przednią i tylną razem.
+title: Jak obejrzeć nagrania z kamery Rexing na PC lub Macu
+description: Kamery Rexing są tanie i dostępne wszędzie w sieci. Jak oglądać nagrania z V1, V5 i serii S na komputerze, według dnia i godziny.
 date: 2026-10-29
 ---
 

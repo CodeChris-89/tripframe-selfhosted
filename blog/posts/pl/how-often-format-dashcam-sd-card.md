@@ -1,6 +1,6 @@
 ---
 title: Jak często formatować kartę SD w kamerze samochodowej?
-description: Nagrywanie w pętli nie oznacza, że nigdy nie trzeba formatować karty. Jak często formatować kartę w kamerze samochodowej, dlaczego robić to w samej kamerze i po czym poznać, że karta się zużywa.
+description: Nagrywanie w pętli nie zwalnia z formatowania. Jak często formatować kartę, dlaczego w kamerze i po czym poznać, że karta się zużywa.
 date: 2026-10-29
 ---
 

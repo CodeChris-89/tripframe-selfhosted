@@ -1,6 +1,6 @@
 ---
-title: Jak oglądać nagrania z kamery samochodowej 70mai na PC lub Macu
-description: Aplikacja 70mai działa tylko na telefonie. Oto jak obejrzeć nagrania z A810, A510, A500S i M500 na komputerze, z uporządkowanymi klipami zwykłymi, zdarzeniowymi i z trybu parkingowego.
+title: Jak oglądać nagrania z kamery 70mai na PC lub Macu
+description: Aplikacja 70mai działa tylko na telefonie. Jak oglądać nagrania z A810, A510, A500S i M500 na komputerze, uporządkowane według typu.
 date: 2026-10-29
 ---
 

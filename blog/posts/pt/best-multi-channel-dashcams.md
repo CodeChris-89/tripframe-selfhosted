@@ -1,6 +1,6 @@
 ---
 title: "As melhores dashcams multicanal de 2026 (3 e 4 câmeras)"
-description: "Motoristas de aplicativo, taxistas e famílias querem mais do que dianteira e traseira. Estas dashcams de três e quatro canais cobrem a via, o interior e as laterais do carro."
+description: Motoristas de aplicativo, taxistas e famílias querem mais que frente e traseira. Dashcams de três e quatro canais para estrada, cabine e laterais.
 date: 2026-10-29
 ---
 

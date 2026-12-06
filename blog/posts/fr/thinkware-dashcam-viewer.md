@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam Thinkware sur PC et Mac
-description: Thinkware répartit les vidéos dans des dossiers comme cont_rec, evt_rec et parking_rec. Voici comment tout voir sur une seule chronologie, avant et arrière ensemble, dans votre navigateur.
+title: Visionner les vidéos d’une dashcam Thinkware sur PC et Mac
+description: Thinkware répartit les vidéos entre cont_rec, evt_rec et parking_rec. Comment tout voir sur une frise, avant et arrière ensemble, dans le navigateur.
 date: 2026-10-29
 ---
 

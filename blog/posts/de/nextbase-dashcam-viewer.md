@@ -1,6 +1,6 @@
 ---
-title: So siehst du Nextbase-Dashcam-Aufnahmen auf deinem Computer an
-description: Spiele Aufnahmen von Nextbase 622GW, 522GW, 422GW und Piqo am PC oder Mac ohne den MyNextbase Player ab. Front- und Heckkamera synchron, sortiert nach Tag und Uhrzeit.
+title: Nextbase-Dashcam-Aufnahmen am Computer ansehen
+description: Nextbase 622GW, 522GW, 422GW und Piqo am PC oder Mac abspielen, ohne MyNextbase Player. Vorn und hinten synchron, nach Tag und Uhrzeit.
 date: 2026-10-29
 ---
 

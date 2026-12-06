@@ -1,6 +1,6 @@
 ---
-title: Jak oglądać nagrania z kamery samochodowej BlackVue bez BlackVue Viewer
-description: Oglądaj nagrania z BlackVue DR970X, DR770X i DR900X na dowolnym komputerze, z uporządkowanymi klipami zwykłymi, zdarzeniowymi i parkingowymi oraz zsynchronizowanym przodem i tyłem. Bez instalacji.
+title: Jak oglądać nagrania BlackVue bez BlackVue Viewer
+description: Oglądaj nagrania z BlackVue DR970X, DR770X i DR900X na każdym komputerze: klipy uporządkowane, przód i tył zsynchronizowane. Bez instalacji.
 date: 2026-10-29
 ---
 

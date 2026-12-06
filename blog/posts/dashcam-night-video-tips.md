@@ -1,6 +1,6 @@
 ---
-title: Dashcam night recording: how to get clearer video in the dark
-description: Why dashcam footage looks grainy or blown out at night, what actually helps (sensor, HDR/WDR, clean glass, placement), and how to check a clip for a readable number plate.
+title: Dashcam night recording: clearer video in the dark
+description: Why night footage looks grainy or blown out, what really helps (sensor, HDR, clean glass, placement), and how to check a number plate is readable.
 date: 2026-11-07
 ---
 

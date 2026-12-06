@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Nextbase na komputerze
-description: Odtwarzaj nagrania z Nextbase 622GW, 522GW, 422GW i Piqo na PC lub Macu bez MyNextbase Player. Kamera przednia i tylna zsynchronizowane, posortowane według dnia i godziny.
+title: Jak obejrzeć nagrania z kamery Nextbase na komputerze
+description: Odtwarzaj nagrania z Nextbase 622GW, 522GW, 422GW i Piqo na PC lub Macu bez MyNextbase Player. Przód i tył zsynchronizowane.
 date: 2026-10-29
 ---
 

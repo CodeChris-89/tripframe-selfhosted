@@ -1,6 +1,6 @@
 ---
 title: Wie oft solltest du die SD-Karte deiner Dashcam formatieren?
-description: Loop-Aufnahme heißt nicht, dass du nie formatieren musst. Wie oft du eine Dashcam-Karte formatieren solltest, warum in der Kamera und woran du erkennst, dass eine Karte verschleißt.
+description: Loop-Aufnahme heißt nicht, dass du nie formatieren musst. Wie oft du die Karte formatierst, warum in der Kamera, und Zeichen von Verschleiß.
 date: 2026-10-29
 ---
 

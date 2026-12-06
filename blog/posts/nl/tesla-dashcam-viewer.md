@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je TeslaCam- en Wachtmodus-beelden op je computer
-description: De viewer in de Tesla zelf is prima voor even snel kijken. Om RecentClips, SavedClips en SentryClips op een pc of Mac door te nemen, voor en achter synchroon, gebruik je je browser.
+description: De viewer in de Tesla is prima voor een snelle blik. Bekijk RecentClips, SavedClips en SentryClips op pc of Mac gewoon in je browser.
 date: 2026-10-29
 ---
 

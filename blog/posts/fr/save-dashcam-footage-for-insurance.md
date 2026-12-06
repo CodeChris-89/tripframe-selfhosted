@@ -1,6 +1,6 @@
 ---
-title: Comment sauvegarder les vidéos de votre dashcam pour l’assurance ou la police
-description: Après un accident ou une quasi-collision, la caméra écrasera vos vidéos en quelques heures. Voici comment sécuriser les bons clips, garder les originaux intacts et les partager sous une forme que les assureurs acceptent.
+title: Garder les vidéos de dashcam pour l’assurance ou la police
+description: Après un accident, la caméra écrase vos vidéos en quelques heures. Comment garder les bons clips, les originaux, et les transmettre à l’assureur.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Cómo ver las grabaciones de una dashcam en PC o Mac"
-description: "Una guía paso a paso para sacar las grabaciones de cualquier dashcam y verlas en Windows o macOS, con las cámaras delantera y trasera juntas y los clips en el orden correcto."
+description: Paso a paso: saca las grabaciones de cualquier dashcam y míralas en Windows o macOS, delantera y trasera juntas y los clips en orden.
 date: 2026-10-29
 ---
 

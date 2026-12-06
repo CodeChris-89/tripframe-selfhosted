@@ -1,6 +1,6 @@
 ---
 title: "Os melhores cartões SD para dashcam em 2026"
-description: "Uma dashcam grava no cartão sem parar, então cartões comuns se desgastam rápido. Estes microSD de alta resistência duram, e veja quanta capacidade a sua câmera precisa."
+description: Uma dashcam grava sem parar e cartões comuns se desgastam rápido. Os microSD de alta resistência que duram, e quanta capacidade você precisa.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Como ver os dados de GPS da dashcam num mapa
-description: A maioria das dashcams com GPS esconde a posição e a velocidade dentro do arquivo de vídeo. Veja onde ficam guardadas, qual marca usa qual formato e como ver a rota ao lado do vídeo.
+description: A maioria das dashcams esconde a posição GPS e a velocidade no vídeo. Onde ficam, que formato cada marca usa e como ver a rota.
 date: 2026-10-29
 updated: 2026-10-30
 ---

@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Rexing-dashcambeelden op een pc of Mac
-description: Rexing-dashcams zijn betaalbaar en worden online veel verkocht. Zo bekijk je beelden van de V1, V5 en S-serie op een computer, gesorteerd op dag en tijd, voor en achter samen.
+description: Rexing-dashcams zijn betaalbaar en online overal te koop. Zo bekijk je V1-, V5- en S-beelden op een computer, op dag en tijd, voor en achter samen.
 date: 2026-10-29
 ---
 

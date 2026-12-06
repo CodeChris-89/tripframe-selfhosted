@@ -1,6 +1,6 @@
 ---
 title: "Come guardare sul computer i video della dashcam Redtiger"
-description: "La F7N di Redtiger e altre dashcam 4K economiche sono bestseller. Ecco come guardare i video su PC o Mac, anteriore e posteriore sincronizzati, con il percorso GPS dove disponibile."
+description: La Redtiger F7N e altre dashcam 4K economiche sono best seller. Come guardare i video su PC o Mac, anteriore e posteriore sincronizzate, con GPS.
 date: 2026-10-29
 ---
 

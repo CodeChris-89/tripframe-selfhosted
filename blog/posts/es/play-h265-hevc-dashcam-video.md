@@ -1,6 +1,6 @@
 ---
-title: "Cómo reproducir vídeo de dashcam en H.265 (HEVC) en Windows y Mac"
-description: "¿Pantalla negra, solo sonido o «no se puede reproducir este archivo»? Tu dashcam probablemente graba en H.265. Cómo reproducirlo en Edge, Chrome, Safari y VLC, o evitarlo por completo."
+title: Reproducir vídeo H.265 (HEVC) de dashcam en Windows y Mac
+description: ¿Pantalla negra o solo sonido? Tu dashcam probablemente graba en H.265. Cómo reproducirlo en Edge, Chrome, Safari y VLC, o evitarlo.
 date: 2026-10-29
 ---
 

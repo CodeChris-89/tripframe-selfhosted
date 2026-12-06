@@ -1,6 +1,6 @@
 ---
 title: Dashcam en hitte: zo bescherm je je camera in de zomer
-description: Een auto in de zon wordt veel heter dan het weer doet vermoeden. Waarom hitte dashcams en SD-kaarten kapotmaakt, supercondensator of accu, en simpele gewoontes die helpen.
+description: Een auto in de zon wordt veel heter dan het weer doet denken. Waarom hitte dashcams en SD-kaarten sloopt, supercondensator of accu, en wat helpt.
 date: 2026-11-14
 ---
 

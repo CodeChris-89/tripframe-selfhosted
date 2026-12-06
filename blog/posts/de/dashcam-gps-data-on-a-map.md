@@ -1,6 +1,6 @@
 ---
 title: So siehst du Dashcam-GPS-Daten auf einer Karte
-description: Die meisten Dashcams mit GPS verstecken Position und Geschwindigkeit in der Videodatei. Wo sie gespeichert sind, welche Marke welches Format nutzt und wie du die Route neben dem Video siehst.
+description: Die meisten Dashcams verstecken GPS-Position und Tempo in der Videodatei. Wo sie stecken, welches Format jede Marke nutzt und wie du die Route siehst.
 date: 2026-10-29
 updated: 2026-10-30
 ---

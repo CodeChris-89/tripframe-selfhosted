@@ -1,6 +1,6 @@
 ---
-title: Filtro polarizador (CPL) para dashcam: ¿reduce los reflejos del parabrisas?
-description: Un filtro polarizador circular puede eliminar los reflejos del salpicadero en el vídeo de una dashcam. Cómo funciona un CPL, cuándo ayuda, cuándo perjudica y cómo instalarlo y comprobar el resultado.
+title: Filtro CPL para dashcam: ¿reduce los reflejos?
+description: Un filtro polarizador circular quita los reflejos del salpicadero del vídeo. Cómo funciona un CPL, cuándo ayuda o molesta y cómo ajustarlo.
 date: 2026-11-21
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: The best budget dashcams of 2026
-description: Good dashcams no longer cost a fortune. These are the cameras under about $120 that record clear, reliable footage, and what you give up compared with pricier models.
+description: Good dashcams no longer cost a fortune. The best cameras under about $120 for clear, reliable footage, and what you give up versus pricier models.
 date: 2026-10-29
 ---
 

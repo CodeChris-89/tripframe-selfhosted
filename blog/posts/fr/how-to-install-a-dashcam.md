@@ -1,6 +1,6 @@
 ---
-title: Installer une dashcam : emplacement, câbles et branchement direct
-description: Où fixer une dashcam, comment cacher le câble et quand la brancher directement sur la boîte à fusibles. Un guide pratique, avec la vérification sur ordinateur que la caméra voit bien ce qu'elle doit voir.
+title: Installer une dashcam : emplacement, câbles et branchement
+description: Où fixer une dashcam, comment cacher le câble et quand la brancher en direct. Un guide pratique, et comment vérifier ce que filme la caméra.
 date: 2026-10-31
 ---
 

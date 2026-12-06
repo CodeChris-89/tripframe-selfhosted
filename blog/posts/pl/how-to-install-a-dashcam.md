@@ -1,6 +1,6 @@
 ---
-title: Jak zamontować kamerę samochodową: miejsce, kable i podłączenie na stałe
-description: Gdzie zamontować kamerę samochodową, jak ukryć kabel i kiedy podłączyć ją do skrzynki bezpieczników. Praktyczny poradnik oraz sprawdzenie na komputerze, czy kamera widzi to, co powinna.
+title: Jak zamontować kamerę samochodową: miejsce i kable
+description: Gdzie zamontować kamerę, jak ukryć kabel i kiedy podłączyć ją na stałe. Praktyczny poradnik oraz jak sprawdzić, co widzi kamera.
 date: 2026-10-31
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: Dashcam polarisatiefilter (CPL): haalt het reflecties uit de voorruit?
-description: Een circulair polarisatiefilter kan reflecties van het dashboard uit dashcambeelden halen. Hoe een CPL werkt, wanneer het helpt, wanneer het juist hindert, en hoe je het instelt en het resultaat controleert.
+title: Dashcam CPL-filter: minder reflecties in de voorruit?
+description: Een circulair polarisatiefilter haalt dashboardreflecties uit dashcambeelden. Hoe een CPL werkt, wanneer het helpt of juist niet, en hoe je hem instelt.
 date: 2026-11-21
 ---
 

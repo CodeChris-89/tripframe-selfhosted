@@ -1,6 +1,6 @@
 ---
-title: "Como reproduzir vídeo de dashcam H.265 (HEVC) no Windows e no Mac"
-description: "Tela preta, só som ou \"este arquivo não pode ser reproduzido\"? Sua dashcam provavelmente grava em H.265. Veja como reproduzir no Edge, no Chrome, no Safari e no VLC, ou como evitar o problema."
+title: Reproduzir vídeo H.265 (HEVC) de dashcam no Windows e Mac
+description: Tela preta ou só som? Sua dashcam provavelmente grava em H.265. Como reproduzir no Edge, Chrome, Safari e VLC, ou evitar o problema.
 date: 2026-10-29
 ---
 

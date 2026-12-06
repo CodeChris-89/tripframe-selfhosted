@@ -1,6 +1,6 @@
 ---
 title: How to view Garmin Dash Cam footage on a PC or Mac
-description: Garmin dashcams save files with short names and no date. Here is how to watch Mini, 47, 57, 67W and X-series footage on a computer, sorted by when it was recorded.
+description: Garmin dashcams save short file names without a date. How to watch Mini, 47, 57, 67W and X-series footage on a computer, sorted by time.
 date: 2026-10-29
 ---
 

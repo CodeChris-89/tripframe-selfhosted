@@ -1,6 +1,6 @@
 ---
-title: Jak obejrzeć nagrania z kamery samochodowej Redtiger na komputerze
-description: Redtiger F7N i inne budżetowe kamery 4K to bestsellery. Oto jak obejrzeć nagrania na PC lub Macu, z kamerą przednią i tylną w synchronizacji oraz trasą GPS tam, gdzie jest dostępna.
+title: Jak obejrzeć nagrania z kamery Redtiger na komputerze
+description: Redtiger F7N i inne tanie kamery 4K to bestsellery. Jak oglądać nagrania na PC lub Macu, przód i tył zsynchronizowane, z trasą GPS.
 date: 2026-10-29
 ---
 

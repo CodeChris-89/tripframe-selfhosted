@@ -1,6 +1,6 @@
 ---
 title: So siehst du Dashcam-Aufnahmen am PC oder Mac an
-description: Eine Schritt-für-Schritt-Anleitung, wie du Aufnahmen von jeder Dashcam holst und unter Windows oder macOS ansiehst, mit Front- und Heckkamera zusammen und den Clips in der richtigen Reihenfolge.
+description: Schritt für Schritt Aufnahmen von jeder Dashcam holen und unter Windows oder macOS ansehen, vorn und hinten zusammen, in der richtigen Reihenfolge.
 date: 2026-10-29
 ---
 

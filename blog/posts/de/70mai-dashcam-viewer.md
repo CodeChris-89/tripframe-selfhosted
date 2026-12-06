@@ -1,6 +1,6 @@
 ---
 title: So siehst du 70mai-Dashcam-Aufnahmen am PC oder Mac an
-description: Die 70mai-App läuft nur auf dem Smartphone. So schaust du Aufnahmen von A810, A510, A500S und M500 am Computer an, mit sortierten Normal-, Ereignis- und Parkclips.
+description: Die 70mai-App läuft nur auf dem Handy. So siehst du Aufnahmen von A810, A510, A500S und M500 am Computer, sauber nach Art sortiert.
 date: 2026-10-29
 ---
 

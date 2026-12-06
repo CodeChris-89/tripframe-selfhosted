@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je dashcambeelden op een pc of Mac
-description: Een stapsgewijze gids om beelden van elke dashcam op je computer te krijgen en op Windows of macOS te bekijken, met voor- en achtercamera samen en de opnames in de juiste volgorde.
+description: Stap voor stap beelden van elke dashcam halen en bekijken op Windows of macOS, met voor- en achtercamera samen en de clips in de juiste volgorde.
 date: 2026-10-29
 ---
 

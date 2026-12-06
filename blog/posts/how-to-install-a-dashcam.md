@@ -1,6 +1,6 @@
 ---
 title: How to install a dashcam: placement, cables and hardwiring
-description: Where to mount a dashcam, how to hide the cable, and when to hardwire it. A practical installation guide, plus how to check on a computer that your camera sees what it should.
+description: Where to mount a dashcam, how to hide the cable and when to hardwire it. A practical guide, plus how to check what your camera sees.
 date: 2026-10-31
 ---
 

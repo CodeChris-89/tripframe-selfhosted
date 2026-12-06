@@ -1,6 +1,6 @@
 ---
-title: So sicherst du Dashcam-Aufnahmen für Versicherung oder Polizei
-description: Nach einem Unfall oder Beinahe-Unfall überschreibt die Kamera deine Aufnahmen innerhalb weniger Stunden. So sicherst du die richtigen Clips, behältst die Originale unverändert und teilst sie in einer Form, die Versicherer akzeptieren.
+title: Dashcam-Aufnahmen für Versicherung oder Polizei sichern
+description: Nach einem Unfall überschreibt die Kamera Aufnahmen binnen Stunden. So sicherst du die richtigen Clips, behältst die Originale und gibst sie weiter.
 date: 2026-10-29
 ---
 

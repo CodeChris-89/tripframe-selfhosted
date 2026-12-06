@@ -1,6 +1,6 @@
 ---
-title: Jak odtworzyć wideo H.265 (HEVC) z kamery samochodowej w systemie Windows i na Macu
-description: "Czarny ekran, sam dźwięk albo komunikat „nie można odtworzyć tego pliku”? Twoja kamera samochodowa prawdopodobnie nagrywa w H.265. Oto jak odtworzyć to w Edge, Chrome, Safari i VLC albo w ogóle tego uniknąć."
+title: Jak odtworzyć wideo H.265 (HEVC) z kamery w Windows i macOS
+description: Czarny ekran albo tylko dźwięk? Kamera pewnie nagrywa w H.265. Jak odtworzyć je w Edge, Chrome, Safari i VLC albo tego uniknąć.
 date: 2026-10-29
 ---
 

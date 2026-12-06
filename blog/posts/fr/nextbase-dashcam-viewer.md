@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam Nextbase sur votre ordinateur
-description: Lisez les enregistrements des Nextbase 622GW, 522GW, 422GW et Piqo sur PC ou Mac sans MyNextbase Player. Caméras avant et arrière synchronisées, triées par jour et par heure.
+title: Visionner les vidéos d’une dashcam Nextbase sur ordinateur
+description: Lisez les vidéos des Nextbase 622GW, 522GW, 422GW et Piqo sur PC ou Mac sans MyNextbase Player. Avant et arrière synchronisés, par jour.
 date: 2026-10-29
 ---
 

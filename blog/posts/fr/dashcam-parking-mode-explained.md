@@ -1,6 +1,6 @@
 ---
 title: Le mode stationnement des dashcams expliqué
-description: Détection de mouvement, détection de choc, accéléré et radar : ce que font les modes stationnement, comment les alimenter sans vider la batterie, et comment retrouver les clips ensuite.
+description: Mouvement, choc, accéléré et radar : ce que font les modes parking, comment les alimenter sans vider la batterie et comment retrouver les clips.
 date: 2026-10-29
 ---
 

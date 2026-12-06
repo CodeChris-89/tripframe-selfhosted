@@ -1,6 +1,6 @@
 ---
 title: "¿Cada cuánto debes formatear la tarjeta SD de tu dashcam?"
-description: "La grabación en bucle no significa que nunca haya que formatear. Cada cuánto formatear la tarjeta de una dashcam, por qué hacerlo en la cámara y las señales de que una tarjeta se está desgastando."
+description: Grabar en bucle no significa no formatear nunca. Cada cuánto formatear la tarjeta, por qué en la cámara y las señales de desgaste.
 date: 2026-10-29
 ---
 

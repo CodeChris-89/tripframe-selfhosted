@@ -1,6 +1,6 @@
 ---
 title: So siehst du Rexing-Dashcam-Aufnahmen am PC oder Mac an
-description: Rexing-Dashcams sind erschwinglich und im Netz weit verbreitet. So schaust du Aufnahmen von V1, V5 und der S-Serie am Computer an, sortiert nach Tag und Uhrzeit, Front und Heck zusammen.
+description: Rexing-Dashcams sind günstig und online überall erhältlich. So siehst du Aufnahmen von V1, V5 und S-Serie am Computer, nach Tag und Zeit sortiert.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Come guardare sul computer i video TeslaCam e della modalità Sentry"
-description: "Il lettore integrato di Tesla va bene per un’occhiata veloce. Per scorrere RecentClips, SavedClips e SentryClips su PC o Mac, con anteriore e posteriore sincronizzati, usa il browser."
+title: Guardare al computer i video TeslaCam e Sentry
+description: Il visualizzatore della Tesla basta per un’occhiata. Per sfogliare RecentClips, SavedClips e SentryClips su PC o Mac, usa il browser.
 date: 2026-10-29
 ---
 

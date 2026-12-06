@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam BlackVue sans BlackVue Viewer
-description: Regardez les enregistrements des BlackVue DR970X, DR770X et DR900X sur n’importe quel ordinateur, avec les clips normaux, d’événement et de stationnement triés et l’avant et l’arrière synchronisés. Rien à installer.
+title: Visionner les vidéos BlackVue sans BlackVue Viewer
+description: Regardez les vidéos des BlackVue DR970X, DR770X et DR900X sur tout ordinateur : clips triés, avant et arrière synchronisés. Rien à installer.
 date: 2026-10-29
 ---
 

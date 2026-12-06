@@ -1,6 +1,6 @@
 ---
 title: Zo zie je GPS-gegevens van je dashcam op een kaart
-description: De meeste dashcams met GPS verbergen positie en snelheid in het videobestand. Hier lees je waar het staat, welk merk welk formaat gebruikt en hoe je de route naast de video ziet.
+description: De meeste dashcams verstoppen GPS-positie en snelheid in het videobestand. Waar het staat, welke merken welk formaat gebruiken en hoe je de route ziet.
 date: 2026-10-29
 updated: 2026-10-30
 ---

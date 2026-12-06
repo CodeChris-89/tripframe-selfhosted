@@ -1,6 +1,6 @@
 ---
-title: So siehst du BlackVue-Dashcam-Aufnahmen ohne BlackVue Viewer an
-description: Schau BlackVue-Aufnahmen von DR970X, DR770X und DR900X auf jedem Computer an, mit sortierten Normal-, Ereignis- und Parkclips und synchroner Front und Heck. Ohne Installation.
+title: BlackVue-Aufnahmen ohne BlackVue Viewer ansehen
+description: Sieh Aufnahmen der BlackVue DR970X, DR770X und DR900X an jedem Computer: Clips sortiert, vorn und hinten synchron. Keine Installation nötig.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Come guardare sul computer i video della dashcam Viofo"
-description: "L’app di Viofo è pensata per il telefono. Ecco come guardare su PC o Mac i video di A119, A129, A139, A229 e A329, anteriore e posteriore sincronizzati, con il percorso GPS su una mappa."
+description: L’app Viofo è fatta per il telefono. Come guardare i video di A119, A129, A139, A229 e A329 su PC o Mac, anteriore e posteriore sincronizzate.
 date: 2026-10-29
 ---
 

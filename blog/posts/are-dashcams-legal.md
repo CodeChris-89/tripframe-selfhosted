@@ -1,6 +1,6 @@
 ---
 title: Are dashcams legal? A practical guide by country
-description: Dashcams are legal in most countries, but rules on windscreen placement, audio, privacy and sharing differ. A plain overview of what to check before you record or post footage.
+description: Dashcams are legal in most countries, but rules on placement, audio, privacy and sharing differ. What to check before you record or post footage.
 date: 2026-11-28
 ---
 

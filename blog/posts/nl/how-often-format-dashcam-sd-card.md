@@ -1,6 +1,6 @@
 ---
 title: Hoe vaak moet je de SD-kaart van je dashcam formatteren?
-description: Loopopname betekent niet dat je nooit hoeft te formatteren. Hoe vaak je een dashcamkaart moet formatteren, waarom in de camera, en de tekenen dat een kaart slijt.
+description: Loop-opname betekent niet dat je nooit hoeft te formatteren. Hoe vaak je een dashcamkaart formatteert, waarom in de camera, en tekenen van slijtage.
 date: 2026-10-29
 ---
 

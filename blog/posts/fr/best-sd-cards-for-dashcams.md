@@ -1,6 +1,6 @@
 ---
 title: Les meilleures cartes SD pour dashcams en 2026
-description: Une dashcam écrit sur sa carte en continu, si bien que les cartes ordinaires s’usent vite. Voici les cartes microSD haute endurance qui tiennent, et la capacité qu’il vous faut selon votre caméra.
+description: Une dashcam écrit sans arrêt, les cartes ordinaires s’usent vite. Les cartes microSD haute endurance qui tiennent, et la capacité qu’il vous faut.
 date: 2026-10-29
 ---
 

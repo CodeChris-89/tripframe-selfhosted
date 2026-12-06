@@ -1,6 +1,6 @@
 ---
 title: "Cómo ver las grabaciones de una dashcam 70mai en PC o Mac"
-description: "La app de 70mai solo funciona en el móvil. Así puedes ver en un ordenador las grabaciones de la A810, A510, A500S y M500, con los clips normales, de evento y de aparcamiento ordenados."
+description: La app de 70mai solo funciona en el móvil. Así ves las grabaciones de A810, A510, A500S y M500 en un ordenador, bien ordenadas.
 date: 2026-10-29
 ---
 

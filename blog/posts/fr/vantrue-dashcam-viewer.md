@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam Vantrue sur votre ordinateur
-description: Les N4 Pro, N5 et la série E de Vantrue enregistrent jusqu’à quatre caméras à la fois. Voici comment toutes les regarder sur PC ou Mac, triées par jour et par heure, sans logiciel supplémentaire.
+title: Visionner les vidéos d’une dashcam Vantrue sur ordinateur
+description: Les Vantrue N4 Pro, N5 et série E filment jusqu’à quatre caméras. Comment toutes les regarder sur PC ou Mac, par jour et heure, sans logiciel.
 date: 2026-10-29
 ---
 

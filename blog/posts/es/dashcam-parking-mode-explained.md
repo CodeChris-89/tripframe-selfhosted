@@ -1,6 +1,6 @@
 ---
 title: "El modo aparcamiento de la dashcam, explicado"
-description: "Detección de movimiento, de impactos, time-lapse y radar: qué hace cada modo de aparcamiento, cómo alimentarlos sin dejarte la batería a cero y cómo encontrar los clips después."
+description: Movimiento, impacto, time-lapse y radar: qué hacen los modos de aparcamiento, cómo alimentarlos sin vaciar la batería y cómo encontrar los clips.
 date: 2026-10-29
 ---
 

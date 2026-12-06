@@ -1,6 +1,6 @@
 ---
 title: The best high-end dashcams of 2026
-description: Premium dashcams add cloud access, radar parking mode, 4K at 60 frames per second and polished apps. These are the ones worth the money, and who they are for.
+description: Premium dashcams add cloud access, radar parking mode and 4K at 60 fps. The high-end models worth the money, and who they are for.
 date: 2026-10-29
 ---
 

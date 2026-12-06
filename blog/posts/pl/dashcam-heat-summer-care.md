@@ -1,6 +1,6 @@
 ---
 title: Kamera samochodowa i upał: jak chronić ją latem
-description: Samochód zaparkowany na słońcu nagrzewa się znacznie bardziej, niż wskazuje pogoda. Dlaczego upał niszczy kamery i karty SD, superkondensator czy akumulator, oraz proste nawyki.
+description: Auto w słońcu nagrzewa się bardziej, niż mówi prognoza. Dlaczego upał niszczy kamery i karty SD, superkondensator czy akumulator, i co pomaga.
 date: 2026-11-14
 ---
 

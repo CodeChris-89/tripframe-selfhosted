@@ -1,6 +1,6 @@
 ---
 title: How to view dashcam footage on a PC or Mac
-description: A step-by-step guide to getting footage off any dashcam and watching it on Windows or macOS, with front and rear cameras together and the clips in the right order.
+description: A step-by-step guide to getting footage off any dashcam and watching it on Windows or macOS, front and rear together, clips in the right order.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "As melhores dashcams intermediárias de 2026"
-description: "Entre $150 e $300 você encontra câmeras dianteira e traseira em 4K ou 2K nítido, GPS e um modo de estacionamento de verdade. Estas são as dashcams que oferecem mais pelo preço."
+description: Entre US$ 150 e US$ 300 você tem 4K ou 2K nítido na frente e atrás, GPS e um bom modo estacionamento. As dashcams com melhor custo-benefício.
 date: 2026-10-29
 ---
 

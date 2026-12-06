@@ -1,6 +1,6 @@
 ---
 title: The best SD cards for dashcams in 2026
-description: A dashcam writes to its card non-stop, so ordinary cards wear out fast. These high-endurance microSD cards last, plus how much capacity you need for your camera.
+description: A dashcam writes non-stop, so ordinary cards wear out fast. The high-endurance microSD cards that last, and how much capacity you need.
 date: 2026-10-29
 ---
 

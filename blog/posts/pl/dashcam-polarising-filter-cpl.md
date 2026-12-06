@@ -1,6 +1,6 @@
 ---
-title: Filtr polaryzacyjny do kamery samochodowej (CPL): czy ogranicza odblaski na szybie?
-description: Kołowy filtr polaryzacyjny potrafi usunąć odbicia deski rozdzielczej z nagrań z kamery samochodowej. Jak działa CPL, kiedy pomaga, kiedy szkodzi oraz jak go ustawić i sprawdzić efekt.
+title: Filtr CPL do kamery: czy ogranicza odblaski na szybie?
+description: Kołowy filtr polaryzacyjny usuwa odbicia deski rozdzielczej z nagrań. Jak działa CPL, kiedy pomaga, a kiedy szkodzi, i jak go ustawić.
 date: 2026-11-21
 ---
 

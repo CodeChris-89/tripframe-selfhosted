@@ -1,6 +1,6 @@
 ---
-title: Les noms de fichiers des dashcams expliqués, marque par marque
-description: Que signifient des noms comme 2024_0315_143022_000123F.MP4 ou REC_2024_03_15_14_30_22_F.MP4 ? Un guide des codes de date, d’heure, de caméra et d’événement dans les noms de fichiers de dashcam.
+title: Noms de fichiers des dashcams expliqués, par marque
+description: Que signifient des noms comme 2024_0315_143022_000123F.MP4 ? Date, heure, caméra et codes d’événement des fichiers de dashcam, par marque.
 date: 2026-10-29
 ---
 

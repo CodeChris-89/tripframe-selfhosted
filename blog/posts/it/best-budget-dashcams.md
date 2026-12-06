@@ -1,6 +1,6 @@
 ---
 title: "Le migliori dashcam economiche del 2026"
-description: "Le buone dashcam non costano più una fortuna. Ecco le telecamere sotto i 120 $ circa che registrano video chiari e affidabili, e a cosa si rinuncia rispetto ai modelli più cari."
+description: Una buona dashcam non costa più una fortuna. Le migliori sotto i 120 $ circa per video nitidi, e cosa perdi rispetto ai modelli più cari.
 date: 2026-10-29
 ---
 

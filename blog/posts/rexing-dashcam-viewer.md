@@ -1,6 +1,6 @@
 ---
 title: How to view Rexing dashcam footage on a PC or Mac
-description: Rexing dashcams are affordable and widely sold online. Here is how to watch V1, V5 and S-series footage on a computer, sorted by day and time, front and rear together.
+description: Rexing dashcams are affordable and sold widely online. How to watch V1, V5 and S-series footage on a computer, by day and time, front and rear.
 date: 2026-10-29
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Come guardare i video della dashcam 70mai su PC o Mac"
-description: "L’app 70mai funziona solo sul telefono. Ecco come guardare su un computer i video di A810, A510, A500S e M500, con le clip normali, evento e parcheggio in ordine."
+description: L’app 70mai funziona solo sul telefono. Ecco come guardare i video di A810, A510, A500S e M500 al computer, ordinati per tipo.
 date: 2026-10-29
 ---
 

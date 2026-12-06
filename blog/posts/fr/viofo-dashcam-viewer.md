@@ -1,6 +1,6 @@
 ---
-title: Comment visionner les vidéos d’une dashcam Viofo sur votre ordinateur
-description: L’application de Viofo est conçue pour votre téléphone. Voici comment regarder les vidéos des A119, A129, A139, A229 et A329 sur PC ou Mac, avant et arrière synchronisés, avec l’itinéraire GPS sur une carte.
+title: Visionner les vidéos d’une dashcam Viofo sur ordinateur
+description: L’app Viofo est faite pour le téléphone. Comment regarder les vidéos A119, A129, A139, A229 et A329 sur PC ou Mac, avant et arrière synchronisés.
 date: 2026-10-29
 ---
 

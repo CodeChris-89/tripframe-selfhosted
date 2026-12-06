@@ -1,6 +1,6 @@
 ---
 title: So siehst du Garmin-Dash-Cam-Aufnahmen am PC oder Mac an
-description: Garmin-Dashcams speichern Dateien mit kurzen Namen und ohne Datum. So schaust du Aufnahmen von Mini, 47, 57, 67W und der X-Serie am Computer an, sortiert nach dem Zeitpunkt der Aufnahme.
+description: Garmin-Dashcams vergeben kurze Dateinamen ohne Datum. So siehst du Aufnahmen von Mini, 47, 57, 67W und X-Serie am Computer, nach Zeit sortiert.
 date: 2026-10-29
 ---
 

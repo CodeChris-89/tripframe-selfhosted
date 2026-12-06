@@ -1,6 +1,6 @@
 ---
-title: Een dashcam installeren: plaatsing, kabels en vast aansluiten
-description: Waar je een dashcam monteert, hoe je de kabel wegwerkt en wanneer je hem vast aansluit. Een praktische installatiegids, plus hoe je op een computer controleert of je camera ziet wat hij moet zien.
+title: Dashcam installeren: plaatsing, kabels en vast aansluiten
+description: Waar je een dashcam monteert, hoe je de kabel wegwerkt en wanneer je hem vast aansluit. Een praktische gids, plus hoe je checkt wat je camera ziet.
 date: 2026-10-31
 ---
 

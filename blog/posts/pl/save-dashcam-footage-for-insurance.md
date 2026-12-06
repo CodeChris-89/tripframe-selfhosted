@@ -1,6 +1,6 @@
 ---
-title: Jak zapisać nagrania z kamery samochodowej dla ubezpieczyciela lub policji
-description: Po wypadku lub niebezpiecznej sytuacji kamera nadpisze Twoje nagranie w ciągu kilku godzin. Oto jak zabezpieczyć właściwe pliki, zachować oryginały w nienaruszonym stanie i udostępnić je w formie akceptowanej przez ubezpieczycieli.
+title: Jak zapisać nagrania z kamery dla ubezpieczyciela i policji
+description: Po kolizji kamera nadpisze nagrania w kilka godzin. Jak zabezpieczyć właściwe klipy, zachować oryginały i przekazać je ubezpieczycielowi.
 date: 2026-10-29
 ---
 

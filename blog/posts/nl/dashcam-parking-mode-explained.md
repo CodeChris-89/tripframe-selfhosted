@@ -1,6 +1,6 @@
 ---
 title: De parkeermodus van een dashcam uitgelegd
-description: Bewegingsdetectie, impactdetectie, timelapse en radar: wat de parkeermodi doen, hoe je ze van stroom voorziet zonder lege accu en hoe je de opnames daarna terugvindt.
+description: Beweging, impact, time-lapse en radar: wat de parkeermodi doen, hoe je ze voedt zonder lege accu en hoe je de clips daarna terugvindt.
 date: 2026-10-29
 ---
 

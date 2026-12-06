@@ -1,6 +1,6 @@
 ---
-title: Comment lire une vidéo de dashcam en H.265 (HEVC) sous Windows et Mac
-description: Écran noir, son seul, ou « ce fichier ne peut pas être lu » ? Votre dashcam enregistre probablement en H.265. Voici comment le lire dans Edge, Chrome, Safari et VLC, ou l’éviter complètement.
+title: Lire une vidéo de dashcam H.265 (HEVC) sous Windows et Mac
+description: Écran noir ou son seul ? Votre dashcam filme sans doute en H.265. Comment le lire dans Edge, Chrome, Safari et VLC, ou l’éviter.
 date: 2026-10-29
 ---
 

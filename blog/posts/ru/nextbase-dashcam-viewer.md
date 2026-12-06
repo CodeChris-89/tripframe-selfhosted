@@ -1,6 +1,6 @@
 ---
 title: Как смотреть записи видеорегистратора Nextbase на компьютере
-description: Воспроизводите записи Nextbase 622GW, 522GW, 422GW и Piqo на ПК или Mac без MyNextbase Player. Передняя и задняя камеры синхронно, по дням и времени.
+description: Смотрите записи Nextbase 622GW, 522GW, 422GW и Piqo на ПК или Mac без MyNextbase Player. Обе камеры синхронно, по дню и времени.
 date: 2026-10-29
 ---
 

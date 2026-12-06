@@ -1,6 +1,6 @@
 ---
-title: "Como salvar gravações da dashcam para a seguradora ou a polícia"
-description: "Depois de uma batida ou de um quase acidente, a câmera sobrescreve suas gravações em poucas horas. Veja como garantir os clipes certos, manter os originais intactos e compartilhá-los de uma forma que as seguradoras aceitem."
+title: Como salvar gravações da dashcam para seguradora ou polícia
+description: Depois de um acidente, a câmera sobrescreve as gravações em horas. Como guardar os clipes certos, manter os originais e enviá-los à seguradora.
 date: 2026-10-29
 ---
 

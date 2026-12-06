@@ -1,6 +1,6 @@
 ---
 title: Een gratis alternatief voor Dashcam Viewer
-description: Dashcam Viewer is een krachtige desktop-app met betaalde Plus- en Pro-licenties. Tripframe is gratis, open source en draait in je browser. Een eerlijke vergelijking, functie voor functie.
+description: Dashcam Viewer is een goede desktopapp met betaalde licenties. Tripframe is gratis, open source en draait in je browser. Een eerlijke vergelijking.
 date: 2026-10-29
 updated: 2026-10-30
 ---

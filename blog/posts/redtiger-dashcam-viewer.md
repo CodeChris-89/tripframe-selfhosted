@@ -1,6 +1,6 @@
 ---
 title: How to view Redtiger dashcam footage on your computer
-description: Redtiger's F7N and other budget 4K dashcams are bestsellers. Here is how to watch the footage on a PC or Mac, front and rear in sync, with the GPS route where available.
+description: Redtiger's F7N and other budget 4K dashcams are bestsellers. How to watch the footage on a PC or Mac, front and rear in sync, with the GPS route.
 date: 2026-10-29
 ---
 

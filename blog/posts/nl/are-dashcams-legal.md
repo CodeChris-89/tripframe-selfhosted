@@ -1,6 +1,6 @@
 ---
 title: Zijn dashcams legaal? Een praktische gids per land
-description: Dashcams zijn in de meeste landen toegestaan, maar de regels over plaatsing, geluid, privacy en delen verschillen. Een heldere inleiding over wat je moet checken voordat je filmt of post.
+description: Dashcams zijn in de meeste landen legaal, maar regels voor plaatsing, geluid, privacy en delen verschillen. Waar je op let voor je filmt of deelt.
 date: 2026-11-28
 ---
 

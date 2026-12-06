@@ -1,6 +1,6 @@
 ---
-title: Nazwy plików z kamer samochodowych wyjaśnione, marka po marce
-description: Co znaczą nazwy takie jak 2024_0315_143022_000123F.MP4 albo REC_2024_03_15_14_30_22_F.MP4? Przewodnik po kodach daty, godziny, kamery i zdarzeń w nazwach plików z kamer samochodowych.
+title: Nazwy plików z kamer samochodowych wyjaśnione
+description: Co znaczą nazwy typu 2024_0315_143022_000123F.MP4? Data, godzina, kamera i kody zdarzeń w nazwach plików kamer, marka po marce.
 date: 2026-10-29
 ---
 

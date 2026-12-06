@@ -1,6 +1,6 @@
 ---
 title: À quelle fréquence formater la carte SD de votre dashcam ?
-description: L’enregistrement en boucle ne dispense pas de formater. À quelle fréquence formater une carte de dashcam, pourquoi le faire dans la caméra, et les signes d’une carte qui s’use.
+description: L’enregistrement en boucle n’évite pas le formatage. À quelle fréquence formater la carte, pourquoi dans la caméra, et les signes d’usure.
 date: 2026-10-29
 ---
 

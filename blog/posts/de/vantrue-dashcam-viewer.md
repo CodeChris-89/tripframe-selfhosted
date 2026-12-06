@@ -1,6 +1,6 @@
 ---
-title: So siehst du Vantrue-Dashcam-Aufnahmen auf deinem Computer an
-description: Vantrues N4 Pro, N5 und die E-Serie nehmen mit bis zu vier Kameras gleichzeitig auf. So schaust du alle am PC oder Mac an, sortiert nach Tag und Uhrzeit, ohne zusätzliche Software.
+title: Vantrue-Dashcam-Aufnahmen am Computer ansehen
+description: Die Vantrue N4 Pro, N5 und E-Serie filmen mit bis zu vier Kameras. So siehst du alle am PC oder Mac, nach Tag und Zeit, ohne Zusatzsoftware.
 date: 2026-10-29
 ---
 

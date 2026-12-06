@@ -1,6 +1,6 @@
 ---
 title: How to view Viofo dashcam footage on your computer
-description: Viofo's own app is built for your phone. Here is how to watch A119, A129, A139, A229 and A329 footage on a PC or Mac, front and rear in sync, with the GPS route on a map.
+description: Viofo's app is built for your phone. How to watch A119, A129, A139, A229 and A329 footage on a PC or Mac, front and rear in sync, GPS on a map.
 date: 2026-10-29
 ---
 

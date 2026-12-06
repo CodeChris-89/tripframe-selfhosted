@@ -1,6 +1,6 @@
 ---
 title: How to view Thinkware dashcam footage on PC and Mac
-description: Thinkware splits footage over folders like cont_rec, evt_rec and parking_rec. Here is how to see all of it on one timeline, front and rear together, in your browser.
+description: Thinkware splits footage over cont_rec, evt_rec and parking_rec. How to see it all on one timeline, front and rear together, in your browser.
 date: 2026-10-29
 ---
 

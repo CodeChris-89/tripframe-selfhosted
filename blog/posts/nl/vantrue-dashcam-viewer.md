@@ -1,6 +1,6 @@
 ---
 title: Zo bekijk je Vantrue-dashcambeelden op je computer
-description: De N4 Pro, N5 en E-serie van Vantrue nemen tot vier camera's tegelijk op. Zo bekijk je ze allemaal op een pc of Mac, gesorteerd op dag en tijd, zonder extra software.
+description: De Vantrue N4 Pro, N5 en E-serie filmen met tot vier camera's. Zo bekijk je ze allemaal op pc of Mac, op dag en tijd, zonder extra software.
 date: 2026-10-29
 ---
 

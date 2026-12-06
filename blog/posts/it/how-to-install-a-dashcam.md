@@ -1,6 +1,6 @@
 ---
-title: Come installare una dashcam: posizione, cavi e collegamento fisso
-description: Dove montare una dashcam, come nascondere il cavo e quando collegarla alla scatola dei fusibili. Una guida pratica, e come verificare al computer che la camera inquadri ciò che deve.
+title: Installare una dashcam: posizione, cavi e collegamento fisso
+description: Dove montare una dashcam, come nascondere il cavo e quando collegarla fissa. Una guida pratica, e come controllare cosa vede la telecamera.
 date: 2026-10-31
 ---
 

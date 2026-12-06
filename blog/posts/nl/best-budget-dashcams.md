@@ -1,6 +1,6 @@
 ---
 title: De beste budgetdashcams van 2026
-description: Goede dashcams kosten tegenwoordig geen fortuin meer. Dit zijn de camera's tot ongeveer $120 die heldere, betrouwbare beelden opnemen, en wat je moet inleveren ten opzichte van duurdere modellen.
+description: Een goede dashcam kost geen fortuin meer. De beste camera's onder ongeveer 120 dollar voor scherpe beelden, en wat je mist ten opzichte van duurdere.
 date: 2026-10-29
 ---
 

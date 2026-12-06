@@ -1,6 +1,6 @@
 ---
 title: Comment visionner les vidéos d’une dashcam sur PC ou Mac
-description: Un guide pas à pas pour sortir les vidéos de n’importe quelle dashcam et les regarder sous Windows ou macOS, avec les caméras avant et arrière ensemble et les clips dans le bon ordre.
+description: Pas à pas : récupérer les vidéos de n’importe quelle dashcam et les regarder sous Windows ou macOS, avant et arrière ensemble, dans l’ordre.
 date: 2026-10-29
 ---
 

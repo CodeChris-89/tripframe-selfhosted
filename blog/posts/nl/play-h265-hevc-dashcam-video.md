@@ -1,6 +1,6 @@
 ---
 title: H.265 (HEVC) dashcamvideo afspelen op Windows en Mac
-description: Zwart scherm, alleen geluid of "dit bestand kan niet worden afgespeeld"? Je dashcam neemt waarschijnlijk op in H.265. Zo speel je het af in Edge, Chrome, Safari en VLC, of omzeil je het helemaal.
+description: Zwart beeld of alleen geluid? Je dashcam filmt waarschijnlijk in H.265. Zo speel je het af in Edge, Chrome, Safari en VLC, of voorkom je het.
 date: 2026-10-29
 ---
 

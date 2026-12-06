@@ -1,6 +1,6 @@
 ---
-title: "Come salvare i video della dashcam per l’assicurazione o la polizia"
-description: "Dopo un incidente o un quasi incidente, la telecamera sovrascrive i tuoi video nel giro di poche ore. Ecco come mettere al sicuro le clip giuste, conservare gli originali e condividerli in una forma accettata dalle assicurazioni."
+title: Salvare i video della dashcam per assicurazione o polizia
+description: Dopo un incidente la dashcam sovrascrive i video in poche ore. Come salvare le clip giuste, conservare gli originali e inviarli all’assicurazione.
 date: 2026-10-29
 ---
 

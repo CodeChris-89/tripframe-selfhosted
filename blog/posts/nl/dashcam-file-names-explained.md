@@ -1,6 +1,6 @@
 ---
 title: Bestandsnamen van dashcams uitgelegd, merk voor merk
-description: Wat betekenen namen als 2024_0315_143022_000123F.MP4 of REC_2024_03_15_14_30_22_F.MP4? Een gids voor de datum-, tijd-, camera- en eventcodes in bestandsnamen van dashcams.
+description: Wat betekenen namen als 2024_0315_143022_000123F.MP4? Uitleg over de datum, tijd, camera en eventcodes in bestandsnamen, per merk.
 date: 2026-10-29
 ---
 

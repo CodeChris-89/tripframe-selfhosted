@@ -1,6 +1,6 @@
 ---
-title: Dashcam polarising filter (CPL): does it cut windscreen glare?
-description: A circular polarising filter can remove dashboard reflections from dashcam video. How a CPL works, when it helps, when it hurts, and how to set it up and check the result.
+title: Dashcam CPL filter: does it cut windscreen glare?
+description: A circular polarising filter removes dashboard reflections from dashcam video. How a CPL works, when it helps or hurts, and how to set it up.
 date: 2026-11-21
 ---
 

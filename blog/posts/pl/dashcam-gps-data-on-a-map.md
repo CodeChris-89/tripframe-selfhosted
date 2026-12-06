@@ -1,6 +1,6 @@
 ---
 title: Jak zobaczyć dane GPS z kamery samochodowej na mapie
-description: Większość kamer samochodowych z GPS ukrywa pozycję i prędkość w pliku wideo. Gdzie to jest zapisane, które marki używają jakiego formatu i jak zobaczyć trasę obok nagrania.
+description: Większość kamer ukrywa pozycję GPS i prędkość w pliku wideo. Gdzie są zapisane, jakiego formatu używa każda marka i jak zobaczyć trasę.
 date: 2026-10-29
 updated: 2026-10-30
 ---

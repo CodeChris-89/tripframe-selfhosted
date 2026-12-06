@@ -1,6 +1,6 @@
 ---
 title: "Com que frequência formatar o cartão SD da dashcam?"
-description: "A gravação em loop não significa que você nunca precisa formatar. Com que frequência formatar o cartão da dashcam, por que fazer isso na câmera e os sinais de que um cartão está se desgastando."
+description: Gravação em loop não dispensa a formatação. Com que frequência formatar o cartão, por que na câmera e os sinais de desgaste.
 date: 2026-10-29
 ---
 
