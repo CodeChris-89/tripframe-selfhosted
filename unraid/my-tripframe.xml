@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>tripframe</Name>
+  <Repository>ghcr.io/codechris-89/tripframe-selfhosted:latest</Repository>
+  <Registry>https://github.com/CodeChris-89/tripframe-selfhosted/pkgs/container/tripframe-selfhosted</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/CodeChris-89/tripframe-selfhosted/issues</Support>
+  <Project>https://github.com/CodeChris-89/tripframe-selfhosted</Project>
+  <Overview>Self-hosted TripFrame dashcam footage viewer with automatic folder ingestion, HTTP Range streaming, live library updates, and cached server-side thumbnails. Mount your dashcam share to /footage (read-only recommended) and open the WebUI. Based on TripFrame by JJanyar (https://github.com/JJanyar/tripframe, MIT license).</Overview>
+  <Category>MediaApp:Video MediaServer:Video</Category>
+  <WebUI>http://[IP]:[PORT:8080]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/CodeChris-89/tripframe-selfhosted/main/unraid/my-tripframe.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/CodeChris-89/tripframe-selfhosted/main/public/icon-512.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI Port" Target="8080" Default="8080" Mode="tcp" Description="Port used to access the TripFrame web interface." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="Dashcam Footage Folder" Target="/footage" Default="/mnt/user/dashcam" Mode="ro" Description="Host folder containing dashcam recordings to auto-ingest. Read-only (ro) is recommended." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/dashcam</Config>
+  <Config Name="Appdata (Index &amp; Thumbnail Cache)" Target="/data" Default="/mnt/user/appdata/tripframe" Mode="rw" Description="Persistent folder for cached MP4 duration metadata and generated JPEG thumbnails." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/tripframe</Config>
+  <Config Name="Library Name" Target="LIBRARY_NAME" Default="Dashcam Footage" Mode="" Description="Display name shown in the TripFrame sidebar and header." Type="Variable" Display="always" Required="false" Mask="false">Dashcam Footage</Config>
+  <Config Name="Rescan Interval (Seconds)" Target="SCAN_INTERVAL_SEC" Default="30" Mode="" Description="How often to poll /footage for new or deleted files (important for Unraid /mnt/user FUSE shares). Set to 0 to rely solely on inotify." Type="Variable" Display="always" Required="false" Mask="false">30</Config>
+  <Config Name="Write Settle Time (Seconds)" Target="SETTLE_SECONDS" Default="3" Mode="" Description="Seconds a newly written file must remain unchanged before being ingested (avoids indexing mid-copy clips)." Type="Variable" Display="advanced" Required="false" Mask="false">3</Config>
+  <Config Name="Server-Side Thumbnails (ffmpeg)" Target="SERVER_THUMBS" Default="true" Mode="" Description="Generate and cache 480px JPEG thumbnails on the server using ffmpeg (recommended for H.265/HEVC clips and large libraries)." Type="Variable" Display="always" Required="false" Mask="false">true</Config>
+  <Config Name="Thumbnail Concurrency" Target="THUMB_CONCURRENCY" Default="2" Mode="" Description="Maximum simultaneous ffmpeg thumbnail jobs." Type="Variable" Display="advanced" Required="false" Mask="false">2</Config>
+  <Config Name="Live Filesystem Watch (inotify)" Target="WATCH_ENABLED" Default="true" Mode="" Description="Enable fs.watch for near-instant detection alongside periodic polling." Type="Variable" Display="advanced" Required="false" Mask="false">true</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID for cache file ownership (99 = nobody on Unraid)." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID for cache file ownership (100 = users on Unraid)." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+  <Config Name="UMASK" Target="UMASK" Default="002" Mode="" Description="File creation umask for /data." Type="Variable" Display="advanced" Required="false" Mask="false">002</Config>
+  <Config Name="Timezone" Target="TZ" Default="UTC" Mode="" Description="Container timezone (e.g. America/New_York, Europe/Berlin)." Type="Variable" Display="always" Required="false" Mask="false">UTC</Config>
+</Container>

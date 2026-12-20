@@ -3,8 +3,9 @@ import './styles.css';
 import { animate, stagger } from 'motion';
 import { parseClip, groupMoments, dayKey } from './parse.js';
 import { scanHandle, scanFileList, scanEntry, supportsPicker, idbGet, idbSet } from './scan.js';
+import { createRemoteFile, fetchServerLibrary, triggerRescan, subscribeServerEvents } from './server.js';
 import { requestThumb, prioritize, dropQueued } from './thumbs.js';
-import { openViewer, refreshViewer } from './viewer.js';
+import { openViewer, refreshViewer, isViewerOpen } from './viewer.js';
 import { readDuration, readInfo } from './mp4.js';
 import { findLoudMoments } from './audio.js';
 import { mergeClips, mergeLayout, canLayout, MergeError } from './merge.js';
@@ -34,6 +35,11 @@ const state = {
   loudOnly: false,
   scanning: null,
   merging: false,
+  selfhost: false,
+  source: 'local', // 'server' | 'local'
+  serverVersion: null,
+  rescanning: false,
+  pendingServerRefresh: false,
 };
 
 mountLogos();
@@ -43,6 +49,11 @@ mountThemeSwitch($('theme-switch'));
 
 function renderStatic() {
   setButton($('open-folder'), 'folder', t('app.openOther'));
+  if (state.selfhost) {
+    const label = state.rescanning ? 'Scanning…' : state.source === 'server' ? 'Rescan folder' : 'Server library';
+    setButton($('rescan-folder'), state.source === 'server' ? 'refresh' : 'server', label);
+    $('rescan-folder').classList.toggle('busy', state.rescanning);
+  }
   if (state.lastDir) setButton($('reopen'), 'reopen', t('app.reopen', { name: state.lastDir.name }));
   setButton($('loud-scan'), state.scanning ? 'stop' : 'loud', t(state.scanning ? 'lib.cancel' : 'lib.loud'));
 }
@@ -150,15 +161,33 @@ function showError(e) {
   hint(t('empty.error', { error: e.message || e }));
 }
 
-async function load(name, scan) {
-  show('loading');
-  $('loading-text').textContent = t('loading.reading', { name });
-  const found = await scan((n) => ($('loading-text').textContent = t('loading.found', { count: plural(n, 'n.file') })));
+async function load(name, scan, { source = 'local', preserveFilters = false, animateIn = true, silent = false } = {}) {
+  const prevScroll = preserveFilters ? $('main').scrollTop : 0;
+  const prevCamera = preserveFilters ? new Set(state.camera) : null;
+  const prevType = preserveFilters ? new Set(state.type) : null;
+
+  if (!silent) {
+    show('loading');
+    $('loading-text').textContent = t('loading.reading', { name });
+  }
+  const found = await scan((n) => !silent && ($('loading-text').textContent = t('loading.found', { count: plural(n, 'n.file') })));
   const clips = found.map(({ path, file }) => parseClip(path, file));
 
+  state.source = source;
+  renderStatic();
+
   if (!clips.length) {
+    state.folder = name;
+    state.fileCount = 0;
+    state.moments = [];
+    $('filters').hidden = true;
     show('empty');
-    hint(t('empty.none', { name }));
+    if (source === 'server') {
+      hint(`No videos or photos found in ${name} yet. Drop dashcam footage into the mounted /footage folder — it will appear here automatically.`);
+      $('drop-hint').classList.remove('error');
+    } else {
+      hint(t('empty.none', { name }));
+    }
     return;
   }
 
@@ -166,23 +195,39 @@ async function load(name, scan) {
   state.fileCount = clips.length;
   state.moments = groupMoments(clips);
   state.durations = new Map();
+  for (const m of state.moments) {
+    if (!m.isPhoto && typeof m.primary.file?.duration === 'number' && Number.isFinite(m.primary.file.duration)) {
+      state.durations.set(m.id, m.primary.file.duration);
+    }
+  }
   if (state.scanning) state.scanning.stop = true;
   state.loud = new Map();
   state.loudOnly = false;
   $('loud-only').checked = false;
   $('loud-only-wrap').hidden = true;
   $('loud-status').textContent = '';
-  state.camera = new Set(state.moments.flatMap((m) => m.cameras));
-  state.type = new Set(state.moments.map((m) => m.type));
+
+  const allCams = new Set(state.moments.flatMap((m) => m.cameras));
+  const allTypes = new Set(state.moments.map((m) => m.type));
+  if (prevCamera && prevType) {
+    const keptCams = new Set([...allCams].filter((c) => prevCamera.has(c)));
+    const keptTypes = new Set([...allTypes].filter((k) => prevType.has(k)));
+    state.camera = keptCams.size ? keptCams : allCams;
+    state.type = keptTypes.size ? keptTypes : allTypes;
+  } else {
+    state.camera = allCams;
+    state.type = allTypes;
+  }
+
   $('folder-name').textContent = name;
   $('folder-name').hidden = false;
   $('filters').hidden = false;
   document.body.classList.add('has-library');
   renderFilters();
-  render({ animateIn: true });
+  render({ animateIn });
   show('library');
-  $('main').scrollTop = 0;
-  if (!reducedMotion()) animate('.filters, .folder-name', { opacity: [0, 1], y: [8, 0] }, { duration: 0.35, ease: [0.22, 1, 0.36, 1] });
+  $('main').scrollTop = prevScroll;
+  if (animateIn && !reducedMotion()) animate('.filters, .folder-name', { opacity: [0, 1], y: [8, 0] }, { duration: 0.35, ease: [0.22, 1, 0.36, 1] });
 }
 
 // ---------- trips ----------
@@ -716,4 +761,68 @@ if (demoLang != null) {
       }),
     ),
   ).catch(showError);
+} else {
+  // Self-hosted mode: detect the auto-ingest server and load the mounted footage folder.
+  (async function initSelfHost() {
+    const initial = await fetchServerLibrary();
+    if (!initial) return;
+
+    state.selfhost = true;
+    document.body.classList.add('selfhost-mode');
+    $('rescan-folder').hidden = false;
+    const noteText = $('local-note-text');
+    if (noteText) {
+      noteText.removeAttribute('data-i18n');
+      noteText.textContent = 'Auto-ingesting mounted footage folder on your server.';
+    }
+
+    const loadFromServer = async (data, { preserveFilters = false, silent = false } = {}) => {
+      const lib = data || (await fetchServerLibrary());
+      if (!lib) return;
+      state.serverVersion = lib.version;
+      const items = lib.files.map((entry) => ({
+        path: entry.path,
+        file: createRemoteFile(entry, lib.serverThumbs),
+      }));
+      await load(lib.folder, async () => items, {
+        source: 'server',
+        preserveFilters,
+        animateIn: !preserveFilters,
+        silent,
+      });
+    };
+
+    $('rescan-folder').addEventListener('click', async () => {
+      if (state.rescanning) return;
+      state.rescanning = true;
+      renderStatic();
+      try {
+        await triggerRescan();
+        await loadFromServer(null, { preserveFilters: state.source === 'server' && state.moments.length > 0, silent: true });
+      } catch (err) {
+        showError(err);
+      } finally {
+        state.rescanning = false;
+        renderStatic();
+      }
+    });
+
+    await loadFromServer(initial);
+
+    subscribeServerEvents((payload) => {
+      if (payload?.version != null && payload.version === state.serverVersion) return;
+      if (state.source !== 'server') return;
+      if (isViewerOpen()) {
+        state.pendingServerRefresh = true;
+        return;
+      }
+      loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
+    });
+
+    document.addEventListener('viewerclose', () => {
+      if (!state.pendingServerRefresh || state.source !== 'server') return;
+      state.pendingServerRefresh = false;
+      loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
+    });
+  })().catch(showError);
 }

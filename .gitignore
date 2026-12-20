@@ -8,3 +8,9 @@ dist
 .vercel
 .env*
 brag-output
+
+# Self-hosted runtime folders
+data/
+footage/
+*.log
+.DS_Store

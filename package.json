@@ -29,8 +29,12 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:selfhost": "vite build --config vite.selfhost.config.js",
+    "dev:selfhost": "vite --config vite.selfhost.config.js",
+    "start": "node server/index.js",
     "preview": "vite preview",
-    "test": "node --test src/*.test.js",
+    "test": "node --test src/*.test.js server/*.test.js",
+    "test:server": "node --test server/*.test.js",
     "i18n:check": "node scripts/i18n-check.mjs"
   },
   "devDependencies": {

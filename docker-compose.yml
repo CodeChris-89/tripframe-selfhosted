@@ -1,0 +1,31 @@
+services:
+  tripframe:
+    image: ghcr.io/codechris-89/tripframe-selfhosted:latest
+    # To build locally instead of pulling from GHCR, uncomment:
+    # build: .
+    container_name: tripframe
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      # Unraid defaults: nobody (99) / users (100)
+      PUID: "99"
+      PGID: "100"
+      UMASK: "002"
+      TZ: "UTC"
+      # Display title shown in the TripFrame UI
+      LIBRARY_NAME: "Dashcam Footage"
+      # Periodic rescan interval in seconds (recommended on Unraid FUSE /mnt/user shares)
+      SCAN_INTERVAL_SEC: "30"
+      # Also watch for instant inotify events when supported
+      WATCH_ENABLED: "true"
+      # Wait N seconds after a file's last write before ingesting (prevents partial reads during sync)
+      SETTLE_SECONDS: "3"
+      # Generate & cache 480px JPEG thumbnails on the server via ffmpeg (great for H.265 clips)
+      SERVER_THUMBS: "true"
+      THUMB_CONCURRENCY: "2"
+    volumes:
+      # Mount your Unraid dashcam share read-only so TripFrame can never modify originals:
+      - /mnt/user/dashcam:/footage:ro
+      # Persistent cache for indexed metadata & thumbnails:
+      - /mnt/user/appdata/tripframe:/data

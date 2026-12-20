@@ -54,6 +54,12 @@ body.app-page {
   transform: translateX(2px);
 }
 
+.sidebar-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .folder-name {
   margin-top: -8px;
   padding: 0 4px;
@@ -66,6 +72,20 @@ body.app-page {
 
 body:not(.has-library) #open-folder {
   display: none;
+}
+
+body.selfhost-mode #open-folder {
+  background: var(--raised);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+body.selfhost-mode #open-folder:hover {
+  background: var(--hover);
+}
+
+#rescan-folder.busy .icon {
+  animation: spin 0.9s linear infinite;
 }
 
 .filters {

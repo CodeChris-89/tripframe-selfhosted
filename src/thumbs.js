@@ -49,6 +49,15 @@ function pump() {
 }
 
 async function build(clip, key) {
+  if (clip.file?.thumbUrl) {
+    try {
+      const res = await fetch(clip.file.thumbUrl);
+      if (res.ok) return { url: clip.file.thumbUrl, duration: clip.file.duration ?? null };
+    } catch {
+      /* fall through to client-side thumbnail generation */
+    }
+  }
+
   const cached = await idbGet('thumbs', key);
   if (cached?.blob) return { url: URL.createObjectURL(cached.blob), duration: cached.duration };
 
@@ -69,7 +78,8 @@ function toBlob(source, w, h) {
 }
 
 async function fromImage(file) {
-  const bmp = await createImageBitmap(file);
+  const src = file.url ? await fetch(file.url).then((r) => r.blob()) : file;
+  const bmp = await createImageBitmap(src);
   const blob = await toBlob(bmp, bmp.width, bmp.height);
   bmp.close();
   return { blob, duration: null };
@@ -115,7 +125,8 @@ function once(el, ok, ms = 10000) {
 }
 
 async function fromVideo(file) {
-  const url = URL.createObjectURL(file);
+  const revoke = !file.url;
+  const url = file.url || URL.createObjectURL(file);
   const v = document.createElement('video');
   v.muted = true;
   v.preload = 'auto';
@@ -134,6 +145,6 @@ async function fromVideo(file) {
   } finally {
     v.removeAttribute('src');
     v.load();
-    URL.revokeObjectURL(url);
+    if (revoke) URL.revokeObjectURL(url);
   }
 }

@@ -25,7 +25,10 @@
       <aside class="sidebar" id="sidebar" data-i18n-attr="aria-label:app.filters">
         <a class="brand" href="/" data-i18n-attr="title:app.home;aria-label:app.home"><span class="brand-logo" data-logo></span></a>
 
-        <button class="btn btn-primary btn-block" id="open-folder" type="button"></button>
+        <div class="sidebar-actions">
+          <button class="btn btn-primary btn-block" id="rescan-folder" type="button" hidden></button>
+          <button class="btn btn-primary btn-block" id="open-folder" type="button"></button>
+        </div>
         <p class="folder-name" id="folder-name" hidden></p>
 
         <div class="filters" id="filters" hidden>
@@ -52,9 +55,9 @@
         </div>
 
         <div class="sidebar-foot">
-          <p class="local-note">
+          <p class="local-note" id="local-note">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/></svg>
-            <span data-i18n="app.local"></span>
+            <span id="local-note-text" data-i18n="app.local"></span>
           </p>
           <div class="prefs">
             <div id="theme-switch"></div>

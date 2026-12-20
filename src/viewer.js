@@ -92,6 +92,8 @@ function nameTile(tile, moment, on) {
   if (inset) inset.style.viewTransitionName = on ? `cam-${moment.cameras[1]}` : '';
 }
 
+export const isViewerOpen = () => !!cur;
+
 export function openViewer(moment, list, tile) {
   const viewer = $('viewer');
   if (!viewer.hidden) return show(moment, list);
@@ -134,6 +136,7 @@ function closeViewer() {
   document.removeEventListener('keydown', onKey, true);
   cancelAnimationFrame(raf);
   (tile || returnFocus)?.focus?.({ preventScroll: true });
+  document.dispatchEvent(new CustomEvent('viewerclose'));
 }
 
 function teardown() {
@@ -163,8 +166,9 @@ function show(moment, list, tile) {
   const urls = [];
   const views = moment.cameras.map((cam, i) => {
     const clip = moment.files[cam];
-    const url = URL.createObjectURL(clip.file);
-    urls.push(url);
+    const isRemote = !!clip.file.url;
+    const url = isRemote ? clip.file.url : URL.createObjectURL(clip.file);
+    if (!isRemote) urls.push(url);
     const media = clip.isPhoto
       ? h('img', { src: url, alt: t('v.photo', { cam: camLabel(cam) }) })
       : h('video', { src: url, preload: 'auto', playsinline: true, poster: posters[i] || null });

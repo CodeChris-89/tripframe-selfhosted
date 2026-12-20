@@ -41,6 +41,8 @@ import {
   Route,
   ChartLine,
   Layers,
+  RefreshCw,
+  HardDrive,
 } from 'lucide';
 import { animate } from 'motion';
 import { t, locale } from './i18n.js';
@@ -88,6 +90,8 @@ const ICONS = {
   route: Route,
   chart: ChartLine,
   layers: Layers,
+  refresh: RefreshCw,
+  server: HardDrive,
 };
 
 export function icon(name, size = 18) {
@@ -167,11 +171,13 @@ export function formatSpan(sec) {
 }
 
 export function saveBlob(blob, name) {
-  const a = h('a', { href: URL.createObjectURL(blob), download: name });
+  const directUrl = blob?.downloadUrl || blob?.url;
+  const href = directUrl || URL.createObjectURL(blob);
+  const a = h('a', { href, download: name });
   document.body.append(a);
   a.click();
   a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  if (!directUrl) setTimeout(() => URL.revokeObjectURL(href), 10000);
 }
 
 let toastTimer;
