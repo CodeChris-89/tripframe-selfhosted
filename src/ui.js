@@ -43,6 +43,7 @@ import {
   Layers,
   RefreshCw,
   HardDrive,
+  LogOut,
 } from 'lucide';
 import { animate } from 'motion';
 import { t, locale } from './i18n.js';
@@ -92,6 +93,7 @@ const ICONS = {
   layers: Layers,
   refresh: RefreshCw,
   server: HardDrive,
+  logout: LogOut,
 };
 
 export function icon(name, size = 18) {

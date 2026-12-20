@@ -52,6 +52,7 @@ ENV NODE_ENV=production \
     SETTLE_SECONDS=3 \
     SERVER_THUMBS=true \
     THUMB_CONCURRENCY=2 \
+    AUTH_ENABLED=true \
     PUID=99 \
     PGID=100 \
     UMASK=002

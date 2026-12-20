@@ -9,6 +9,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadConfig } from './config.js';
+import { AuthService } from './auth.js';
 import { LibraryIndexer } from './indexer.js';
 import { ThumbService } from './thumbs.js';
 
@@ -38,14 +39,40 @@ function mimeFor(filePath) {
   return MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream';
 }
 
-function sendJson(res, status, data) {
+function sendJson(res, status, data, extraHeaders = {}) {
   const body = JSON.stringify(data);
   res.writeHead(status, {
     'Content-Type': 'application/json; charset=utf-8',
     'Content-Length': Buffer.byteLength(body),
     'Cache-Control': 'no-store',
+    ...extraHeaders,
   });
   res.end(body);
+}
+
+function readJsonBody(req, maxBytes = 16 * 1024) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let total = 0;
+    req.on('data', (chunk) => {
+      total += chunk.length;
+      if (total > maxBytes) {
+        req.destroy();
+        reject(new Error('Body too large'));
+        return;
+      }
+      chunks.push(chunk);
+    });
+    req.on('end', () => {
+      if (!total) return resolve({});
+      try {
+        resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));
+      } catch {
+        reject(new Error('Invalid JSON'));
+      }
+    });
+    req.on('error', reject);
+  });
 }
 
 function safeDownloadName(name) {
@@ -149,6 +176,12 @@ async function streamFile(req, res, absPath, { contentType, cacheControl, downlo
 }
 
 export function createAppServer(config = loadConfig(), logger = console) {
+  const authService = new AuthService({
+    dataDir: config.dataDir,
+    enabled: config.authEnabled !== false,
+    logger,
+  });
+
   const thumbService = new ThumbService({
     enabled: config.serverThumbs,
     dataDir: config.dataDir,
@@ -219,15 +252,63 @@ export function createAppServer(config = loadConfig(), logger = console) {
       // --- API routes ---
 
       if (pathname === '/api/health' && (method === 'GET' || method === 'HEAD')) {
-        const snap = indexer.getSnapshot();
         return sendJson(res, 200, {
           status: 'ok',
-          folder: snap.folder,
-          scanning: snap.scanning,
-          fileCount: snap.files.length,
-          version: snap.version,
-          updatedAt: snap.updatedAt,
+          authEnabled: authService.enabled,
+          needsSetup: authService.needsSetup(),
+          fileCount: indexer.entries.size,
           ffmpeg: thumbService.isReady(),
+        });
+      }
+
+      if (pathname === '/api/auth/status' && method === 'GET') {
+        return sendJson(res, 200, authService.getStatus(req));
+      }
+
+      if (pathname === '/api/auth/setup' && method === 'POST') {
+        let body;
+        try {
+          body = await readJsonBody(req);
+        } catch {
+          return sendJson(res, 400, { error: 'Invalid request body' });
+        }
+        const result = await authService.setupPassword(body.password, body.confirmPassword, req);
+        if (!result.ok) return sendJson(res, result.status, { error: result.error });
+        return sendJson(
+          res,
+          200,
+          { ok: true, authenticated: true, needsSetup: false },
+          result.cookie ? { 'Set-Cookie': result.cookie } : {},
+        );
+      }
+
+      if (pathname === '/api/auth/login' && method === 'POST') {
+        let body;
+        try {
+          body = await readJsonBody(req);
+        } catch {
+          return sendJson(res, 400, { error: 'Invalid request body' });
+        }
+        const result = await authService.login(body.password, req);
+        if (!result.ok) return sendJson(res, result.status, { error: result.error });
+        return sendJson(
+          res,
+          200,
+          { ok: true, authenticated: true, needsSetup: false },
+          result.cookie ? { 'Set-Cookie': result.cookie } : {},
+        );
+      }
+
+      if (pathname === '/api/auth/logout' && method === 'POST') {
+        const cookie = await authService.logout(req);
+        return sendJson(res, 200, { ok: true, authenticated: false }, { 'Set-Cookie': cookie });
+      }
+
+      // All remaining /api/* routes require authentication when auth is enabled.
+      if (pathname.startsWith('/api/') && !authService.isAuthenticated(req)) {
+        return sendJson(res, 401, {
+          error: authService.needsSetup() ? 'Password setup required' : 'Authentication required',
+          needsSetup: authService.needsSetup(),
         });
       }
 
@@ -361,9 +442,11 @@ export function createAppServer(config = loadConfig(), logger = console) {
 
   return {
     server,
+    authService,
     indexer,
     thumbService,
     async start() {
+      await authService.init();
       await thumbService.init();
       await indexer.start();
       await new Promise((resolve, reject) => {

@@ -57,19 +57,66 @@ export function createRemoteFile(entry, serverThumbs = false) {
   };
 }
 
+export async function fetchAuthStatus() {
+  try {
+    const res = await fetch('/api/auth/status', { cache: 'no-store' });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
+export async function setupPassword(password, confirmPassword) {
+  const res = await fetch('/api/auth/setup', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password, confirmPassword }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `Setup failed (${res.status})`);
+  return data;
+}
+
+export async function loginWithPassword(password) {
+  const res = await fetch('/api/auth/login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `Sign in failed (${res.status})`);
+  return data;
+}
+
+export async function logoutServer() {
+  await fetch('/api/auth/logout', { method: 'POST' }).catch(() => {});
+}
+
 export async function fetchServerLibrary() {
   try {
     const res = await fetch('/api/library', { cache: 'no-store' });
+    if (res.status === 401) {
+      const err = new Error('Authentication required');
+      err.status = 401;
+      throw err;
+    }
     if (!res.ok) return null;
     const data = await res.json();
     return data?.mode === 'selfhost' ? data : null;
-  } catch {
+  } catch (err) {
+    if (err?.status === 401) throw err;
     return null;
   }
 }
 
 export async function triggerRescan() {
   const res = await fetch('/api/rescan', { method: 'POST' });
+  if (res.status === 401) {
+    const err = new Error('Authentication required');
+    err.status = 401;
+    throw err;
+  }
   if (!res.ok) throw new Error(`Rescan failed (${res.status})`);
   return res.json();
 }

@@ -24,6 +24,8 @@ services:
       # Generate & cache 480px JPEG thumbnails on the server via ffmpeg (great for H.265 clips)
       SERVER_THUMBS: "true"
       THUMB_CONCURRENCY: "2"
+      # Require password login (first visitor sets the password, stored hashed in /data/auth.json)
+      AUTH_ENABLED: "true"
     volumes:
       # Mount your Unraid dashcam share read-only so TripFrame can never modify originals:
       - /mnt/user/dashcam:/footage:ro

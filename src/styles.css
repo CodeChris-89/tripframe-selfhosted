@@ -88,6 +88,120 @@ body.selfhost-mode #open-folder:hover {
   animation: spin 0.9s linear infinite;
 }
 
+#logout-btn {
+  background: var(--raised);
+  color: var(--ink-2);
+  border: 1px solid var(--line);
+}
+
+#logout-btn:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+/* ---------- self-hosted login / first-run setup mask ---------- */
+
+.auth-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--bg);
+}
+
+.auth-gate[hidden] {
+  display: none;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  border-radius: calc(var(--radius) * 1.5);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-brand {
+  margin-bottom: 4px;
+}
+
+.auth-brand .brand-logo {
+  height: 32px;
+  color: var(--ink);
+}
+
+.auth-card h1 {
+  margin: 0;
+  font: 700 22px/1.25 var(--font-display);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.auth-subtitle {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.auth-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 15px/1.2 inherit;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.auth-field input:focus {
+  outline: none;
+  border-color: var(--ink-2);
+  box-shadow: 0 0 0 3px rgba(255, 194, 26, 0.28);
+}
+
+.auth-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  background: rgba(200, 30, 60, 0.14);
+  color: #e0526a;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.auth-hint {
+  margin: 2px 0 0;
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
 .filters {
   display: flex;
   flex-direction: column;

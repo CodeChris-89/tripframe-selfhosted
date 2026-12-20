@@ -70,6 +70,7 @@ test('server: auto-ingests mounted folder, streams byte ranges, blocks traversal
         thumbConcurrency: 1,
         thumbWidth: 480,
         followSymlinks: false,
+        authEnabled: false,
       },
       silentLogger,
     );
@@ -163,6 +164,7 @@ test('server: generates cached ffmpeg thumbnail and pushes SSE library update', 
         thumbConcurrency: 1,
         thumbWidth: 480,
         followSymlinks: false,
+        authEnabled: false,
       },
       silentLogger,
     );
@@ -238,6 +240,7 @@ test('tripframe mp4 reader works over HTTP Range requests (GPS + fps)', async ()
         thumbConcurrency: 1,
         thumbWidth: 480,
         followSymlinks: false,
+        authEnabled: false,
       },
       silentLogger,
     );
@@ -257,6 +260,113 @@ test('tripframe mp4 reader works over HTTP Range requests (GPS + fps)', async ()
       assert.ok(info.gps.length > 0, `expected embedded Novatek GPS points, got ${info.gps.length}`);
     } finally {
       globalThis.fetch = origFetch;
+      await app.stop();
+    }
+  });
+});
+
+test('auth: first visitor sets password, locks APIs until logged in, persists hash, supports logout', async () => {
+  await withTempDirs(async ({ footageDir, dataDir, distDir }) => {
+    const app = createAppServer(
+      {
+        host: '127.0.0.1',
+        port: 0,
+        footageDir,
+        dataDir,
+        distDir,
+        libraryName: 'Protected',
+        scanIntervalSec: 0,
+        watchEnabled: false,
+        settleSeconds: 0,
+        serverThumbs: false,
+        authEnabled: true,
+      },
+      silentLogger,
+    );
+
+    const port = await app.start();
+    const base = `http://127.0.0.1:${port}`;
+
+    try {
+      // 1. Initial status requires first-run setup
+      const status1 = await (await fetch(`${base}/api/auth/status`)).json();
+      assert.equal(status1.needsSetup, true);
+      assert.equal(status1.authenticated, false);
+
+      // 2. Protected APIs reject unauthenticated callers
+      assert.equal((await fetch(`${base}/api/library`)).status, 401);
+      assert.equal((await fetch(`${base}/api/rescan`, { method: 'POST' })).status, 401);
+      assert.equal((await fetch(`${base}/api/events`)).status, 401);
+      assert.equal((await fetch(`${base}/api/health`)).status, 200);
+
+      // 3. Setup validation (too short / mismatch)
+      const shortRes = await fetch(`${base}/api/auth/setup`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'short', confirmPassword: 'short' }),
+      });
+      assert.equal(shortRes.status, 400);
+
+      const mismatchRes = await fetch(`${base}/api/auth/setup`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'correct-horse-battery', confirmPassword: 'different-password' }),
+      });
+      assert.equal(mismatchRes.status, 400);
+
+      // 4. First valid setup succeeds and issues HttpOnly session cookie
+      const setupRes = await fetch(`${base}/api/auth/setup`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'super-secret-password', confirmPassword: 'super-secret-password' }),
+      });
+      assert.equal(setupRes.status, 200);
+      const setCookie = setupRes.headers.get('set-cookie') || '';
+      assert.match(setCookie, /tf_session=/);
+      assert.match(setCookie, /HttpOnly/i);
+      const cookie = setCookie.split(';')[0];
+
+      // 5. auth.json never stores the plaintext password
+      const authRaw = await fs.readFile(path.join(dataDir, 'auth.json'), 'utf8');
+      assert.ok(!authRaw.includes('super-secret-password'));
+
+      // 6. Second setup attempt is rejected with 409 Conflict
+      const setupAgain = await fetch(`${base}/api/auth/setup`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'another-password', confirmPassword: 'another-password' }),
+      });
+      assert.equal(setupAgain.status, 409);
+
+      // 7. Authenticated request succeeds
+      const libRes = await fetch(`${base}/api/library`, { headers: { Cookie: cookie } });
+      assert.equal(libRes.status, 200);
+
+      // 8. Logout invalidates the session
+      const logoutRes = await fetch(`${base}/api/auth/logout`, {
+        method: 'POST',
+        headers: { Cookie: cookie },
+      });
+      assert.equal(logoutRes.status, 200);
+      assert.equal((await fetch(`${base}/api/library`, { headers: { Cookie: cookie } })).status, 401);
+
+      // 9. Wrong password returns 401, right password logs back in
+      const badLogin = await fetch(`${base}/api/auth/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'wrong-password' }),
+      });
+      assert.equal(badLogin.status, 401);
+
+      const goodLogin = await fetch(`${base}/api/auth/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: 'super-secret-password' }),
+      });
+      assert.equal(goodLogin.status, 200);
+      const newCookie = (goodLogin.headers.get('set-cookie') || '').split(';')[0];
+      assert.equal((await fetch(`${base}/api/library`, { headers: { Cookie: newCookie } })).status, 200);
+    } finally {
       await app.stop();
     }
   });

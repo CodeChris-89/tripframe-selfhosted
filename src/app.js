@@ -3,7 +3,16 @@ import './styles.css';
 import { animate, stagger } from 'motion';
 import { parseClip, groupMoments, dayKey } from './parse.js';
 import { scanHandle, scanFileList, scanEntry, supportsPicker, idbGet, idbSet } from './scan.js';
-import { createRemoteFile, fetchServerLibrary, triggerRescan, subscribeServerEvents } from './server.js';
+import {
+  createRemoteFile,
+  fetchAuthStatus,
+  setupPassword,
+  loginWithPassword,
+  logoutServer,
+  fetchServerLibrary,
+  triggerRescan,
+  subscribeServerEvents,
+} from './server.js';
 import { requestThumb, prioritize, dropQueued } from './thumbs.js';
 import { openViewer, refreshViewer, isViewerOpen } from './viewer.js';
 import { readDuration, readInfo } from './mp4.js';
@@ -762,23 +771,85 @@ if (demoLang != null) {
     ),
   ).catch(showError);
 } else {
-  // Self-hosted mode: detect the auto-ingest server and load the mounted footage folder.
+  // Self-hosted mode: detect the auto-ingest server, enforce password setup/login,
+  // and load the mounted footage folder once authenticated.
   (async function initSelfHost() {
-    const initial = await fetchServerLibrary();
-    if (!initial) return;
+    const auth = await fetchAuthStatus();
+    if (!auth) return;
 
-    state.selfhost = true;
-    document.body.classList.add('selfhost-mode');
-    $('rescan-folder').hidden = false;
-    const noteText = $('local-note-text');
-    if (noteText) {
-      noteText.removeAttribute('data-i18n');
-      noteText.textContent = 'Auto-ingesting mounted footage folder on your server.';
-    }
+    const gate = $('auth-gate');
+    const form = $('auth-form');
+    const titleEl = $('auth-title');
+    const subtitleEl = $('auth-subtitle');
+    const passInput = $('auth-password');
+    const confirmWrap = $('auth-confirm-wrap');
+    const confirmInput = $('auth-confirm');
+    const errorEl = $('auth-error');
+    const submitBtn = $('auth-submit');
+    const hintEl = $('auth-hint');
+    const logoutBtn = $('logout-btn');
+
+    let eventSource = null;
+    let listenersBound = false;
+    let activeMode = 'login'; // 'setup' | 'login'
+    const minLen = auth.minPasswordLength || 8;
+
+    const showAuthError = (msg) => {
+      errorEl.textContent = msg;
+      errorEl.hidden = !msg;
+    };
+
+    const showAuthGate = (mode) => {
+      activeMode = mode;
+      const isSetup = mode === 'setup';
+      titleEl.textContent = isSetup ? 'Set up Tripframe' : 'Sign in to Tripframe';
+      subtitleEl.textContent = isSetup
+        ? 'Create a password to protect your dashcam library. No username is required.'
+        : 'Enter your password to view your dashcam library.';
+      passInput.autocomplete = isSetup ? 'new-password' : 'current-password';
+      passInput.minLength = isSetup ? minLen : 0;
+      passInput.value = '';
+      confirmInput.value = '';
+      confirmWrap.hidden = !isSetup;
+      confirmInput.required = isSetup;
+      submitBtn.textContent = isSetup ? 'Set password & continue' : 'Unlock';
+      hintEl.textContent = isSetup
+        ? `At least ${minLen} characters. To reset later, delete auth.json from /data and restart.`
+        : 'Forgot your password? Delete auth.json from /data and restart the container.';
+      hintEl.hidden = false;
+      showAuthError('');
+      $('app').inert = true;
+      gate.hidden = false;
+      requestAnimationFrame(() => passInput.focus());
+    };
+
+    const hideAuthGate = () => {
+      gate.hidden = true;
+      $('app').inert = false;
+    };
+
+    const disconnectEvents = () => {
+      if (eventSource) {
+        eventSource.close();
+        eventSource = null;
+      }
+    };
 
     const loadFromServer = async (data, { preserveFilters = false, silent = false } = {}) => {
-      const lib = data || (await fetchServerLibrary());
-      if (!lib) return;
+      let lib = data;
+      if (!lib) {
+        try {
+          lib = await fetchServerLibrary();
+        } catch (err) {
+          if (err?.status === 401) {
+            disconnectEvents();
+            showAuthGate('login');
+            return false;
+          }
+          throw err;
+        }
+      }
+      if (!lib) return false;
       state.serverVersion = lib.version;
       const items = lib.files.map((entry) => ({
         path: entry.path,
@@ -790,39 +861,119 @@ if (demoLang != null) {
         animateIn: !preserveFilters,
         silent,
       });
+      return true;
     };
 
-    $('rescan-folder').addEventListener('click', async () => {
-      if (state.rescanning) return;
-      state.rescanning = true;
-      renderStatic();
+    const enterApp = async () => {
+      state.selfhost = true;
+      document.body.classList.add('selfhost-mode');
+      $('rescan-folder').hidden = false;
+      if (auth.authEnabled) {
+        setButton(logoutBtn, 'logout', 'Lock / Sign out');
+        logoutBtn.hidden = false;
+      }
+      const noteText = $('local-note-text');
+      if (noteText) {
+        noteText.removeAttribute('data-i18n');
+        noteText.textContent = 'Auto-ingesting mounted footage folder on your server.';
+      }
+
+      if (!listenersBound) {
+        listenersBound = true;
+
+        $('rescan-folder').addEventListener('click', async () => {
+          if (state.rescanning) return;
+          state.rescanning = true;
+          renderStatic();
+          try {
+            await triggerRescan();
+            await loadFromServer(null, { preserveFilters: state.source === 'server' && state.moments.length > 0, silent: true });
+          } catch (err) {
+            if (err?.status === 401) {
+              disconnectEvents();
+              showAuthGate('login');
+            } else {
+              showError(err);
+            }
+          } finally {
+            state.rescanning = false;
+            renderStatic();
+          }
+        });
+
+        logoutBtn.addEventListener('click', async () => {
+          disconnectEvents();
+          await logoutServer();
+          state.moments = [];
+          state.fileCount = 0;
+          $('library').replaceChildren();
+          $('filters').hidden = true;
+          show('empty');
+          showAuthGate('login');
+        });
+
+        document.addEventListener('viewerclose', () => {
+          if (!state.pendingServerRefresh || state.source !== 'server') return;
+          state.pendingServerRefresh = false;
+          loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
+        });
+      }
+
+      hideAuthGate();
+      const loaded = await loadFromServer(null);
+      if (!loaded) return;
+
+      disconnectEvents();
+      eventSource = subscribeServerEvents((payload) => {
+        if (payload?.version != null && payload.version === state.serverVersion) return;
+        if (state.source !== 'server') return;
+        if (isViewerOpen()) {
+          state.pendingServerRefresh = true;
+          return;
+        }
+        loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
+      });
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      showAuthError('');
+      const password = passInput.value;
+      const confirmPassword = confirmInput.value;
+
+      if (activeMode === 'setup') {
+        if (password.length < minLen) {
+          showAuthError(`Password must be at least ${minLen} characters.`);
+          return;
+        }
+        if (password !== confirmPassword) {
+          showAuthError('Passwords do not match.');
+          return;
+        }
+      }
+
+      submitBtn.disabled = true;
       try {
-        await triggerRescan();
-        await loadFromServer(null, { preserveFilters: state.source === 'server' && state.moments.length > 0, silent: true });
+        if (activeMode === 'setup') {
+          await setupPassword(password, confirmPassword);
+        } else {
+          await loginWithPassword(password);
+        }
+        await enterApp();
       } catch (err) {
-        showError(err);
+        showAuthError(err.message || 'Authentication failed.');
+        passInput.select();
       } finally {
-        state.rescanning = false;
-        renderStatic();
+        submitBtn.disabled = false;
       }
     });
 
-    await loadFromServer(initial);
-
-    subscribeServerEvents((payload) => {
-      if (payload?.version != null && payload.version === state.serverVersion) return;
-      if (state.source !== 'server') return;
-      if (isViewerOpen()) {
-        state.pendingServerRefresh = true;
-        return;
-      }
-      loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
-    });
-
-    document.addEventListener('viewerclose', () => {
-      if (!state.pendingServerRefresh || state.source !== 'server') return;
-      state.pendingServerRefresh = false;
-      loadFromServer(null, { preserveFilters: state.moments.length > 0, silent: true }).catch(console.error);
-    });
+    if (auth.needsSetup) {
+      showAuthGate('setup');
+    } else if (!auth.authenticated) {
+      showAuthGate('login');
+    } else {
+      await enterApp();
+    }
   })().catch(showError);
 }

@@ -28,6 +28,7 @@ Upstream TripFrame is a purely client-side static site that opens a local SD car
 - **HTTP Range streaming:** Serves video playback, GPS/telemetry parsing, loud-moment audio analysis, and trip merging over HTTP `206 Partial Content` Range requests.
 - **Cached server-side thumbnails (`ffmpeg`):** Generates and caches 480px JPEG thumbnails in `/data/thumbs/` (supports H.265/HEVC clips in every browser).
 - **Live browser updates (SSE):** Open browser tabs automatically refresh via `/api/events` when new footage arrives (deferred if you're currently watching a clip). A manual **Rescan folder** button is also in the sidebar, and the local folder picker remains available.
+- **First-run password protection:** On first visit, you set a password (no username required) stored as a salted `scrypt` hash in `/data/auth.json`. All library, media, thumbnail, rescan, and SSE endpoints require an authenticated `HttpOnly` session cookie. Delete `/data/auth.json` and restart to reset.
 - **Direct app landing:** Visiting `http://<unraid-ip>:8080/` redirects straight to `/app/` without the marketing homepage.
 
 ---
@@ -81,6 +82,7 @@ ghcr.io/codechris-89/tripframe-selfhosted:latest
 | `WATCH_ENABLED` | `true` | Enable `fs.watch` alongside periodic polling |
 | `SETTLE_SECONDS` | `3` | Wait time after last modification before ingesting a file |
 | `SERVER_THUMBS` | `true` | Generate & cache 480px JPEG thumbnails on the server via `ffmpeg` |
+| `AUTH_ENABLED` | `true` | Require password login (first visitor sets password; stored hashed in `/data/auth.json`) |
 | `THUMB_CONCURRENCY` | `2` | Max simultaneous `ffmpeg` thumbnail workers |
 | `FOLLOW_SYMLINKS` | `false` | Whether to follow symlinks inside `FOOTAGE_DIR` |
 | `PUID` / `PGID` / `UMASK` | `99` / `100` / `002` | Ownership & permissions for `/data` (Unraid `nobody:users`) |

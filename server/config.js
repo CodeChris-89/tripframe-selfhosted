@@ -35,5 +35,6 @@ export function loadConfig(env = process.env) {
     thumbConcurrency: parseIntEnv(env.THUMB_CONCURRENCY, 2, 1),
     thumbWidth: parseIntEnv(env.THUMB_WIDTH, 480, 120),
     followSymlinks: parseBool(env.FOLLOW_SYMLINKS, false),
+    authEnabled: parseBool(env.AUTH_ENABLED, true),
   };
 }

@@ -66,6 +66,7 @@
               <select id="lang"></select>
             </label>
           </div>
+          <button class="btn btn-block" id="logout-btn" type="button" hidden></button>
         </div>
       </aside>
 
@@ -274,6 +275,27 @@
           <button class="btn btn-ghost icon-only" type="button" popovertarget="keys-card" popovertargetaction="hide" data-i18n-attr="aria-label:k.close" id="keys-close"></button>
         </div>
         <dl class="keys-list" id="keys-list"></dl>
+      </div>
+    </div>
+
+    <div class="auth-gate" id="auth-gate" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+      <div class="auth-card">
+        <div class="auth-brand"><span class="brand-logo" data-logo></span></div>
+        <h1 id="auth-title">Sign in to Tripframe</h1>
+        <p class="auth-subtitle" id="auth-subtitle">Enter your password to access your dashcam library.</p>
+        <form class="auth-form" id="auth-form" autocomplete="on">
+          <label class="auth-field">
+            <span id="auth-password-label">Password</span>
+            <input type="password" id="auth-password" name="password" autocomplete="current-password" required />
+          </label>
+          <label class="auth-field" id="auth-confirm-wrap" hidden>
+            <span>Confirm password</span>
+            <input type="password" id="auth-confirm" name="confirmPassword" autocomplete="new-password" />
+          </label>
+          <p class="auth-error" id="auth-error" role="alert" hidden></p>
+          <button class="btn btn-primary btn-large btn-block" id="auth-submit" type="submit">Unlock</button>
+        </form>
+        <p class="auth-hint" id="auth-hint" hidden></p>
       </div>
     </div>
 
